@@ -1,0 +1,3967 @@
+{
+ "source": "https://penciltale.in/sitemap.xml + facts.json",
+ "illustrations": [
+  {
+   "slug": "accounting-budget-planning",
+   "title": "Accounting Budget Planning",
+   "url": "https://penciltale.in/illustrations/accounting-budget-planning/"
+  },
+  {
+   "slug": "accounting-expense-tracking",
+   "title": "Accounting Expense Tracking",
+   "url": "https://penciltale.in/illustrations/accounting-expense-tracking/"
+  },
+  {
+   "slug": "accounting-financial-report",
+   "title": "Accounting Financial Report",
+   "url": "https://penciltale.in/illustrations/accounting-financial-report/"
+  },
+  {
+   "slug": "accounting-tax-filing",
+   "title": "Accounting Tax Filing",
+   "url": "https://penciltale.in/illustrations/accounting-tax-filing/"
+  },
+  {
+   "slug": "admin-panel-overview",
+   "title": "Admin Panel Overview",
+   "url": "https://penciltale.in/illustrations/admin-panel-overview/"
+  },
+  {
+   "slug": "admin-settings-dashboard",
+   "title": "Admin Settings Dashboard",
+   "url": "https://penciltale.in/illustrations/admin-settings-dashboard/"
+  },
+  {
+   "slug": "admin-user-management",
+   "title": "Admin User Management",
+   "url": "https://penciltale.in/illustrations/admin-user-management/"
+  },
+  {
+   "slug": "agency-brand-palette",
+   "title": "Agency Brand Palette",
+   "url": "https://penciltale.in/illustrations/agency-brand-palette/"
+  },
+  {
+   "slug": "agency-creative-desk",
+   "title": "Agency Creative Desk",
+   "url": "https://penciltale.in/illustrations/agency-creative-desk/"
+  },
+  {
+   "slug": "agency-portfolio-gallery",
+   "title": "Agency Portfolio Gallery",
+   "url": "https://penciltale.in/illustrations/agency-portfolio-gallery/"
+  },
+  {
+   "slug": "ai-ai-email-assistant",
+   "title": "Ai Ai Email Assistant",
+   "url": "https://penciltale.in/illustrations/ai-ai-email-assistant/"
+  },
+  {
+   "slug": "ai-chat-conversation-odette-v2",
+   "title": "Ai Chat Conversation Odette V2",
+   "url": "https://penciltale.in/illustrations/ai-chat-conversation-odette-v2/"
+  },
+  {
+   "slug": "ai-code-assistant",
+   "title": "Ai Code Assistant",
+   "url": "https://penciltale.in/illustrations/ai-code-assistant/"
+  },
+  {
+   "slug": "ai-customer-support",
+   "title": "Ai Customer Support",
+   "url": "https://penciltale.in/illustrations/ai-customer-support/"
+  },
+  {
+   "slug": "ai-data-analytics",
+   "title": "Ai Data Analytics",
+   "url": "https://penciltale.in/illustrations/ai-data-analytics/"
+  },
+  {
+   "slug": "ai-data-analytics-2",
+   "title": "Ai Data Analytics 2",
+   "url": "https://penciltale.in/illustrations/ai-data-analytics-2/"
+  },
+  {
+   "slug": "ai-document",
+   "title": "Ai Document",
+   "url": "https://penciltale.in/illustrations/ai-document/"
+  },
+  {
+   "slug": "ai-image-generator-batc",
+   "title": "Ai Image Generator Batc",
+   "url": "https://penciltale.in/illustrations/ai-image-generator-batc/"
+  },
+  {
+   "slug": "ai-meeting-notes",
+   "title": "Ai Meeting Notes",
+   "url": "https://penciltale.in/illustrations/ai-meeting-notes/"
+  },
+  {
+   "slug": "ai-meeting-summary",
+   "title": "Ai Meeting Summary",
+   "url": "https://penciltale.in/illustrations/ai-meeting-summary/"
+  },
+  {
+   "slug": "ai-photo-enhancer",
+   "title": "Ai Photo Enhancer",
+   "url": "https://penciltale.in/illustrations/ai-photo-enhancer/"
+  },
+  {
+   "slug": "ai-recommendation-engine",
+   "title": "Ai Recommendation Engine",
+   "url": "https://penciltale.in/illustrations/ai-recommendation-engine/"
+  },
+  {
+   "slug": "ai-study-tutor",
+   "title": "Ai Study Tutor",
+   "url": "https://penciltale.in/illustrations/ai-study-tutor/"
+  },
+  {
+   "slug": "ai-translation",
+   "title": "Ai Translation",
+   "url": "https://penciltale.in/illustrations/ai-translation/"
+  },
+  {
+   "slug": "ai-translation-2",
+   "title": "Ai Translation 2",
+   "url": "https://penciltale.in/illustrations/ai-translation-2/"
+  },
+  {
+   "slug": "ai-translation-3",
+   "title": "Ai Translation 3",
+   "url": "https://penciltale.in/illustrations/ai-translation-3/"
+  },
+  {
+   "slug": "ai-voice-assistant-batc",
+   "title": "Ai Voice Assistant Batc",
+   "url": "https://penciltale.in/illustrations/ai-voice-assistant-batc/"
+  },
+  {
+   "slug": "ai-writing-assistant",
+   "title": "Ai Writing Assistant",
+   "url": "https://penciltale.in/illustrations/ai-writing-assistant/"
+  },
+  {
+   "slug": "alert-error-cross",
+   "title": "Alert Error Cross",
+   "url": "https://penciltale.in/illustrations/alert-error-cross/"
+  },
+  {
+   "slug": "alert-info-circle",
+   "title": "Alert Info Circle",
+   "url": "https://penciltale.in/illustrations/alert-info-circle/"
+  },
+  {
+   "slug": "alert-security-warning",
+   "title": "Alert Security Warning",
+   "url": "https://penciltale.in/illustrations/alert-security-warning/"
+  },
+  {
+   "slug": "alert-success-check",
+   "title": "Alert Success Check",
+   "url": "https://penciltale.in/illustrations/alert-success-check/"
+  },
+  {
+   "slug": "alert-system-update",
+   "title": "Alert System Update",
+   "url": "https://penciltale.in/illustrations/alert-system-update/"
+  },
+  {
+   "slug": "alert-warning-triangle",
+   "title": "Alert Warning Triangle",
+   "url": "https://penciltale.in/illustrations/alert-warning-triangle/"
+  },
+  {
+   "slug": "analytics-bar-chart-team",
+   "title": "Analytics Bar Chart Team",
+   "url": "https://penciltale.in/illustrations/analytics-bar-chart-team/"
+  },
+  {
+   "slug": "analytics-funnel",
+   "title": "Analytics Funnel",
+   "url": "https://penciltale.in/illustrations/analytics-funnel/"
+  },
+  {
+   "slug": "analytics-line-graph",
+   "title": "Analytics Line Graph",
+   "url": "https://penciltale.in/illustrations/analytics-line-graph/"
+  },
+  {
+   "slug": "analytics-pie-chart",
+   "title": "Analytics Pie Chart",
+   "url": "https://penciltale.in/illustrations/analytics-pie-chart/"
+  },
+  {
+   "slug": "api-developer-tools",
+   "title": "Api Developer Tools",
+   "url": "https://penciltale.in/illustrations/api-developer-tools/"
+  },
+  {
+   "slug": "app-launch-hand-phone",
+   "title": "App Launch Hand Phone",
+   "url": "https://penciltale.in/illustrations/app-launch-hand-phone/"
+  },
+  {
+   "slug": "app-launch-phone-qr",
+   "title": "App Launch Phone Qr",
+   "url": "https://penciltale.in/illustrations/app-launch-phone-qr/"
+  },
+  {
+   "slug": "app-launch-phone-rocket",
+   "title": "App Launch Phone Rocket",
+   "url": "https://penciltale.in/illustrations/app-launch-phone-rocket/"
+  },
+  {
+   "slug": "app-launch-two-phones",
+   "title": "App Launch Two Phones",
+   "url": "https://penciltale.in/illustrations/app-launch-two-phones/"
+  },
+  {
+   "slug": "art-class-easel",
+   "title": "Art Class Easel",
+   "url": "https://penciltale.in/illustrations/art-class-easel/"
+  },
+  {
+   "slug": "b-success-form-submitted",
+   "title": "B Success Form Submitted",
+   "url": "https://penciltale.in/illustrations/b-success-form-submitted/"
+  },
+  {
+   "slug": "b-success-upload-complete",
+   "title": "B Success Upload Complete",
+   "url": "https://penciltale.in/illustrations/b-success-upload-complete/"
+  },
+  {
+   "slug": "banking-account-overview",
+   "title": "Banking Account Overview",
+   "url": "https://penciltale.in/illustrations/banking-account-overview/"
+  },
+  {
+   "slug": "banking-loan-approval",
+   "title": "Banking Loan Approval",
+   "url": "https://penciltale.in/illustrations/banking-loan-approval/"
+  },
+  {
+   "slug": "banking-savings-growth",
+   "title": "Banking Savings Growth",
+   "url": "https://penciltale.in/illustrations/banking-savings-growth/"
+  },
+  {
+   "slug": "beauty-makeup-artist-kit",
+   "title": "Beauty Makeup Artist Kit",
+   "url": "https://penciltale.in/illustrations/beauty-makeup-artist-kit/"
+  },
+  {
+   "slug": "beauty-nail-art-studio",
+   "title": "Beauty Nail Art Studio",
+   "url": "https://penciltale.in/illustrations/beauty-nail-art-studio/"
+  },
+  {
+   "slug": "beauty-natural-cosmetics-ingredients",
+   "title": "Beauty Natural Cosmetics Ingredients",
+   "url": "https://penciltale.in/illustrations/beauty-natural-cosmetics-ingredients/"
+  },
+  {
+   "slug": "beauty-perfume-fragrance-selection",
+   "title": "Beauty Perfume Fragrance Selection",
+   "url": "https://penciltale.in/illustrations/beauty-perfume-fragrance-selection/"
+  },
+  {
+   "slug": "beauty-skin-analysis-app",
+   "title": "Beauty Skin Analysis App",
+   "url": "https://penciltale.in/illustrations/beauty-skin-analysis-app/"
+  },
+  {
+   "slug": "beauty-skincare-routine-shelf",
+   "title": "Beauty Skincare Routine Shelf",
+   "url": "https://penciltale.in/illustrations/beauty-skincare-routine-shelf/"
+  },
+  {
+   "slug": "beta-launch-countdown",
+   "title": "Beta Launch Countdown",
+   "url": "https://penciltale.in/illustrations/beta-launch-countdown/"
+  },
+  {
+   "slug": "billing-cancel-subscription",
+   "title": "Billing Cancel Subscription",
+   "url": "https://penciltale.in/illustrations/billing-cancel-subscription/"
+  },
+  {
+   "slug": "billing-invoice-payment",
+   "title": "Billing Invoice Payment",
+   "url": "https://penciltale.in/illustrations/billing-invoice-payment/"
+  },
+  {
+   "slug": "billing-invoice-reminder",
+   "title": "Billing Invoice Reminder",
+   "url": "https://penciltale.in/illustrations/billing-invoice-reminder/"
+  },
+  {
+   "slug": "billing-payment-method-card",
+   "title": "Billing Payment Method Card",
+   "url": "https://penciltale.in/illustrations/billing-payment-method-card/"
+  },
+  {
+   "slug": "billing-pricing-tiers",
+   "title": "Billing Pricing Tiers",
+   "url": "https://penciltale.in/illustrations/billing-pricing-tiers/"
+  },
+  {
+   "slug": "billing-refund-guarantee",
+   "title": "Billing Refund Guarantee",
+   "url": "https://penciltale.in/illustrations/billing-refund-guarantee/"
+  },
+  {
+   "slug": "billing-subscription-plan",
+   "title": "Billing Subscription Plan",
+   "url": "https://penciltale.in/illustrations/billing-subscription-plan/"
+  },
+  {
+   "slug": "billing-subscription-renewal",
+   "title": "Billing Subscription Renewal",
+   "url": "https://penciltale.in/illustrations/billing-subscription-renewal/"
+  },
+  {
+   "slug": "billing-upgrade-plan",
+   "title": "Billing Upgrade Plan",
+   "url": "https://penciltale.in/illustrations/billing-upgrade-plan/"
+  },
+  {
+   "slug": "blank-board-empty-projects",
+   "title": "Blank Board Empty Projects",
+   "url": "https://penciltale.in/illustrations/blank-board-empty-projects/"
+  },
+  {
+   "slug": "blank-course-cards",
+   "title": "Blank Course Cards",
+   "url": "https://penciltale.in/illustrations/blank-course-cards/"
+  },
+  {
+   "slug": "blank-frames-empty-photo-gallery",
+   "title": "Blank Frames Empty Photo Gallery",
+   "url": "https://penciltale.in/illustrations/blank-frames-empty-photo-gallery/"
+  },
+  {
+   "slug": "blank-month",
+   "title": "Blank Month",
+   "url": "https://penciltale.in/illustrations/blank-month/"
+  },
+  {
+   "slug": "blank-pages-empty-recipe-book",
+   "title": "Blank Pages Empty Recipe Book",
+   "url": "https://penciltale.in/illustrations/blank-pages-empty-recipe-book/"
+  },
+  {
+   "slug": "blog-archive-old-articles",
+   "title": "Blog Archive Old Articles",
+   "url": "https://penciltale.in/illustrations/blog-archive-old-articles/"
+  },
+  {
+   "slug": "blog-article-reading",
+   "title": "Blog Article Reading",
+   "url": "https://penciltale.in/illustrations/blog-article-reading/"
+  },
+  {
+   "slug": "blog-categories-browsing",
+   "title": "Blog Categories Browsing",
+   "url": "https://penciltale.in/illustrations/blog-categories-browsing/"
+  },
+  {
+   "slug": "blog-comment-discussion",
+   "title": "Blog Comment Discussion",
+   "url": "https://penciltale.in/illustrations/blog-comment-discussion/"
+  },
+  {
+   "slug": "blog-content-calendar-planning",
+   "title": "Blog Content Calendar Planning",
+   "url": "https://penciltale.in/illustrations/blog-content-calendar-planning/"
+  },
+  {
+   "slug": "blog-content-ideas-brainstorm",
+   "title": "Blog Content Ideas Brainstorm",
+   "url": "https://penciltale.in/illustrations/blog-content-ideas-brainstorm/"
+  },
+  {
+   "slug": "blog-content-marketing-funnel",
+   "title": "Blog Content Marketing Funnel",
+   "url": "https://penciltale.in/illustrations/blog-content-marketing-funnel/"
+  },
+  {
+   "slug": "blog-ebook-lead-magnet-download",
+   "title": "Blog Ebook Lead Magnet Download",
+   "url": "https://penciltale.in/illustrations/blog-ebook-lead-magnet-download/"
+  },
+  {
+   "slug": "blog-editorial-proofreading",
+   "title": "Blog Editorial Proofreading",
+   "url": "https://penciltale.in/illustrations/blog-editorial-proofreading/"
+  },
+  {
+   "slug": "blog-email-newsletter-reading",
+   "title": "Blog Email Newsletter Reading",
+   "url": "https://penciltale.in/illustrations/blog-email-newsletter-reading/"
+  },
+  {
+   "slug": "blog-guest-author-profile",
+   "title": "Blog Guest Author Profile",
+   "url": "https://penciltale.in/illustrations/blog-guest-author-profile/"
+  },
+  {
+   "slug": "blog-newsletter-signup",
+   "title": "Blog Newsletter Signup",
+   "url": "https://penciltale.in/illustrations/blog-newsletter-signup/"
+  },
+  {
+   "slug": "blog-podcast-audio-article",
+   "title": "Blog Podcast Audio Article",
+   "url": "https://penciltale.in/illustrations/blog-podcast-audio-article/"
+  },
+  {
+   "slug": "blog-publishing-paper-plane",
+   "title": "Blog Publishing Paper Plane",
+   "url": "https://penciltale.in/illustrations/blog-publishing-paper-plane/"
+  },
+  {
+   "slug": "blog-rss-feed-subscription",
+   "title": "Blog Rss Feed Subscription",
+   "url": "https://penciltale.in/illustrations/blog-rss-feed-subscription/"
+  },
+  {
+   "slug": "blog-seo-content-writing",
+   "title": "Blog Seo Content Writing",
+   "url": "https://penciltale.in/illustrations/blog-seo-content-writing/"
+  },
+  {
+   "slug": "blog-writing-block-empty-draft",
+   "title": "Blog Writing Block Empty Draft",
+   "url": "https://penciltale.in/illustrations/blog-writing-block-empty-draft/"
+  },
+  {
+   "slug": "blog-writing-desk",
+   "title": "Blog Writing Desk",
+   "url": "https://penciltale.in/illustrations/blog-writing-desk/"
+  },
+  {
+   "slug": "booking-appointment-system",
+   "title": "Booking Appointment System",
+   "url": "https://penciltale.in/illustrations/booking-appointment-system/"
+  },
+  {
+   "slug": "buy-now-pay-later",
+   "title": "Buy Now Pay Later",
+   "url": "https://penciltale.in/illustrations/buy-now-pay-later/"
+  },
+  {
+   "slug": "cal-agenda-list",
+   "title": "Cal Agenda List",
+   "url": "https://penciltale.in/illustrations/cal-agenda-list/"
+  },
+  {
+   "slug": "cal-availability-slots",
+   "title": "Cal Availability Slots",
+   "url": "https://penciltale.in/illustrations/cal-availability-slots/"
+  },
+  {
+   "slug": "cal-book-appointment",
+   "title": "Cal Book Appointment",
+   "url": "https://penciltale.in/illustrations/cal-book-appointment/"
+  },
+  {
+   "slug": "cal-date-picker",
+   "title": "Cal Date Picker",
+   "url": "https://penciltale.in/illustrations/cal-date-picker/"
+  },
+  {
+   "slug": "cal-deadline-countdown",
+   "title": "Cal Deadline Countdown",
+   "url": "https://penciltale.in/illustrations/cal-deadline-countdown/"
+  },
+  {
+   "slug": "cal-focus-time-block",
+   "title": "Cal Focus Time Block",
+   "url": "https://penciltale.in/illustrations/cal-focus-time-block/"
+  },
+  {
+   "slug": "cal-holiday-calendar",
+   "title": "Cal Holiday Calendar",
+   "url": "https://penciltale.in/illustrations/cal-holiday-calendar/"
+  },
+  {
+   "slug": "cal-invite-attendees",
+   "title": "Cal Invite Attendees",
+   "url": "https://penciltale.in/illustrations/cal-invite-attendees/"
+  },
+  {
+   "slug": "cal-month-view-planning",
+   "title": "Cal Month View Planning",
+   "url": "https://penciltale.in/illustrations/cal-month-view-planning/"
+  },
+  {
+   "slug": "cal-overdue-task-date",
+   "title": "Cal Overdue Task Date",
+   "url": "https://penciltale.in/illustrations/cal-overdue-task-date/"
+  },
+  {
+   "slug": "cal-recurring-event",
+   "title": "Cal Recurring Event",
+   "url": "https://penciltale.in/illustrations/cal-recurring-event/"
+  },
+  {
+   "slug": "cal-reminder-bell-date",
+   "title": "Cal Reminder Bell Date",
+   "url": "https://penciltale.in/illustrations/cal-reminder-bell-date/"
+  },
+  {
+   "slug": "cal-reschedule-event",
+   "title": "Cal Reschedule Event",
+   "url": "https://penciltale.in/illustrations/cal-reschedule-event/"
+  },
+  {
+   "slug": "cal-sync-devices",
+   "title": "Cal Sync Devices",
+   "url": "https://penciltale.in/illustrations/cal-sync-devices/"
+  },
+  {
+   "slug": "cal-team-meeting-slot",
+   "title": "Cal Team Meeting Slot",
+   "url": "https://penciltale.in/illustrations/cal-team-meeting-slot/"
+  },
+  {
+   "slug": "cal-timezone-world-clock",
+   "title": "Cal Timezone World Clock",
+   "url": "https://penciltale.in/illustrations/cal-timezone-world-clock/"
+  },
+  {
+   "slug": "cal-week-schedule",
+   "title": "Cal Week Schedule",
+   "url": "https://penciltale.in/illustrations/cal-week-schedule/"
+  },
+  {
+   "slug": "cal-year-planner",
+   "title": "Cal Year Planner",
+   "url": "https://penciltale.in/illustrations/cal-year-planner/"
+  },
+  {
+   "slug": "calendar-scheduling",
+   "title": "Calendar Scheduling",
+   "url": "https://penciltale.in/illustrations/calendar-scheduling/"
+  },
+  {
+   "slug": "certificate-achievement-badge",
+   "title": "Certificate Achievement Badge",
+   "url": "https://penciltale.in/illustrations/certificate-achievement-badge/"
+  },
+  {
+   "slug": "clear-bin-empty-trash",
+   "title": "Clear Bin Empty Trash",
+   "url": "https://penciltale.in/illustrations/clear-bin-empty-trash/"
+  },
+  {
+   "slug": "cloud-sync-backup",
+   "title": "Cloud Sync Backup",
+   "url": "https://penciltale.in/illustrations/cloud-sync-backup/"
+  },
+  {
+   "slug": "coding-bootcamp-pair",
+   "title": "Coding Bootcamp Pair",
+   "url": "https://penciltale.in/illustrations/coding-bootcamp-pair/"
+  },
+  {
+   "slug": "crm-customer-pipeline",
+   "title": "Crm Customer Pipeline",
+   "url": "https://penciltale.in/illustrations/crm-customer-pipeline/"
+  },
+  {
+   "slug": "culture-team-celebration",
+   "title": "Culture Team Celebration",
+   "url": "https://penciltale.in/illustrations/culture-team-celebration/"
+  },
+  {
+   "slug": "customer-support-helpdesk",
+   "title": "Customer Support Helpdesk",
+   "url": "https://penciltale.in/illustrations/customer-support-helpdesk/"
+  },
+  {
+   "slug": "data-export-download",
+   "title": "Data Export Download",
+   "url": "https://penciltale.in/illustrations/data-export-download/"
+  },
+  {
+   "slug": "data-filter-funnel",
+   "title": "Data Filter Funnel",
+   "url": "https://penciltale.in/illustrations/data-filter-funnel/"
+  },
+  {
+   "slug": "data-import-export",
+   "title": "Data Import Export",
+   "url": "https://penciltale.in/illustrations/data-import-export/"
+  },
+  {
+   "slug": "data-pipeline-flow",
+   "title": "Data Pipeline Flow",
+   "url": "https://penciltale.in/illustrations/data-pipeline-flow/"
+  },
+  {
+   "slug": "data-search-insights",
+   "title": "Data Search Insights",
+   "url": "https://penciltale.in/illustrations/data-search-insights/"
+  },
+  {
+   "slug": "design-3d-modeling-sculpt",
+   "title": "Design 3D Modeling Sculpt",
+   "url": "https://penciltale.in/illustrations/design-3d-modeling-sculpt/"
+  },
+  {
+   "slug": "design-accessibility-contrast-check",
+   "title": "Design Accessibility Contrast Check",
+   "url": "https://penciltale.in/illustrations/design-accessibility-contrast-check/"
+  },
+  {
+   "slug": "design-animation-motion-frames",
+   "title": "Design Animation Motion Frames",
+   "url": "https://penciltale.in/illustrations/design-animation-motion-frames/"
+  },
+  {
+   "slug": "design-asset-library-organizer",
+   "title": "Design Asset Library Organizer",
+   "url": "https://penciltale.in/illustrations/design-asset-library-organizer/"
+  },
+  {
+   "slug": "design-icon-set-grid",
+   "title": "Design Icon Set Grid",
+   "url": "https://penciltale.in/illustrations/design-icon-set-grid/"
+  },
+  {
+   "slug": "design-illustration-drawing-tablet",
+   "title": "Design Illustration Drawing Tablet",
+   "url": "https://penciltale.in/illustrations/design-illustration-drawing-tablet/"
+  },
+  {
+   "slug": "design-logo-branding-identity",
+   "title": "Design Logo Branding Identity",
+   "url": "https://penciltale.in/illustrations/design-logo-branding-identity/"
+  },
+  {
+   "slug": "design-moodboard-inspiration-wall",
+   "title": "Design Moodboard Inspiration Wall",
+   "url": "https://penciltale.in/illustrations/design-moodboard-inspiration-wall/"
+  },
+  {
+   "slug": "design-photo-editing-retouch",
+   "title": "Design Photo Editing Retouch",
+   "url": "https://penciltale.in/illustrations/design-photo-editing-retouch/"
+  },
+  {
+   "slug": "design-presentation-pitch-deck",
+   "title": "Design Presentation Pitch Deck",
+   "url": "https://penciltale.in/illustrations/design-presentation-pitch-deck/"
+  },
+  {
+   "slug": "design-print-poster-layout",
+   "title": "Design Print Poster Layout",
+   "url": "https://penciltale.in/illustrations/design-print-poster-layout/"
+  },
+  {
+   "slug": "design-prototype-mobile-app",
+   "title": "Design Prototype Mobile App",
+   "url": "https://penciltale.in/illustrations/design-prototype-mobile-app/"
+  },
+  {
+   "slug": "design-responsive-layout-devices",
+   "title": "Design Responsive Layout Devices",
+   "url": "https://penciltale.in/illustrations/design-responsive-layout-devices/"
+  },
+  {
+   "slug": "design-system-components-library",
+   "title": "Design System Components Library",
+   "url": "https://penciltale.in/illustrations/design-system-components-library/"
+  },
+  {
+   "slug": "design-typography-lettering",
+   "title": "Design Typography Lettering",
+   "url": "https://penciltale.in/illustrations/design-typography-lettering/"
+  },
+  {
+   "slug": "design-ui-wireframe-sketching",
+   "title": "Design Ui Wireframe Sketching",
+   "url": "https://penciltale.in/illustrations/design-ui-wireframe-sketching/"
+  },
+  {
+   "slug": "design-ux-user-research-notes",
+   "title": "Design Ux User Research Notes",
+   "url": "https://penciltale.in/illustrations/design-ux-user-research-notes/"
+  },
+  {
+   "slug": "design-vector-shapes-pen-tool",
+   "title": "Design Vector Shapes Pen Tool",
+   "url": "https://penciltale.in/illustrations/design-vector-shapes-pen-tool/"
+  },
+  {
+   "slug": "dev-api-integration-connect",
+   "title": "Dev Api Integration Connect",
+   "url": "https://penciltale.in/illustrations/dev-api-integration-connect/"
+  },
+  {
+   "slug": "dev-cloud-infrastructure-scaling",
+   "title": "Dev Cloud Infrastructure Scaling",
+   "url": "https://penciltale.in/illustrations/dev-cloud-infrastructure-scaling/"
+  },
+  {
+   "slug": "dev-code-editor-workspace",
+   "title": "Dev Code Editor Workspace",
+   "url": "https://penciltale.in/illustrations/dev-code-editor-workspace/"
+  },
+  {
+   "slug": "dev-code-review-feedback",
+   "title": "Dev Code Review Feedback",
+   "url": "https://penciltale.in/illustrations/dev-code-review-feedback/"
+  },
+  {
+   "slug": "dev-code-testing-quality",
+   "title": "Dev Code Testing Quality",
+   "url": "https://penciltale.in/illustrations/dev-code-testing-quality/"
+  },
+  {
+   "slug": "dev-database-query-design",
+   "title": "Dev Database Query Design",
+   "url": "https://penciltale.in/illustrations/dev-database-query-design/"
+  },
+  {
+   "slug": "dev-debugging-bug-hunt",
+   "title": "Dev Debugging Bug Hunt",
+   "url": "https://penciltale.in/illustrations/dev-debugging-bug-hunt/"
+  },
+  {
+   "slug": "dev-deploy-release-rocket",
+   "title": "Dev Deploy Release Rocket",
+   "url": "https://penciltale.in/illustrations/dev-deploy-release-rocket/"
+  },
+  {
+   "slug": "dev-developer-community-hackathon",
+   "title": "Dev Developer Community Hackathon",
+   "url": "https://penciltale.in/illustrations/dev-developer-community-hackathon/"
+  },
+  {
+   "slug": "dev-devops-pipeline-automation",
+   "title": "Dev Devops Pipeline Automation",
+   "url": "https://penciltale.in/illustrations/dev-devops-pipeline-automation/"
+  },
+  {
+   "slug": "dev-documentation-guide-writing",
+   "title": "Dev Documentation Guide Writing",
+   "url": "https://penciltale.in/illustrations/dev-documentation-guide-writing/"
+  },
+  {
+   "slug": "dev-git-branch-merge",
+   "title": "Dev Git Branch Merge",
+   "url": "https://penciltale.in/illustrations/dev-git-branch-merge/"
+  },
+  {
+   "slug": "dev-mobile-app-development",
+   "title": "Dev Mobile App Development",
+   "url": "https://penciltale.in/illustrations/dev-mobile-app-development/"
+  },
+  {
+   "slug": "dev-open-source-contribution",
+   "title": "Dev Open Source Contribution",
+   "url": "https://penciltale.in/illustrations/dev-open-source-contribution/"
+  },
+  {
+   "slug": "dev-server-hosting-uptime",
+   "title": "Dev Server Hosting Uptime",
+   "url": "https://penciltale.in/illustrations/dev-server-hosting-uptime/"
+  },
+  {
+   "slug": "dev-terminal-command-line",
+   "title": "Dev Terminal Command Line",
+   "url": "https://penciltale.in/illustrations/dev-terminal-command-line/"
+  },
+  {
+   "slug": "dev-version-control-history",
+   "title": "Dev Version Control History",
+   "url": "https://penciltale.in/illustrations/dev-version-control-history/"
+  },
+  {
+   "slug": "dev-website-building-launch",
+   "title": "Dev Website Building Launch",
+   "url": "https://penciltale.in/illustrations/dev-website-building-launch/"
+  },
+  {
+   "slug": "document-signing",
+   "title": "Document Signing",
+   "url": "https://penciltale.in/illustrations/document-signing/"
+  },
+  {
+   "slug": "eco-bicycle-city-commute",
+   "title": "Eco Bicycle City Commute",
+   "url": "https://penciltale.in/illustrations/eco-bicycle-city-commute/"
+  },
+  {
+   "slug": "eco-carbon-footprint-path",
+   "title": "Eco Carbon Footprint Path",
+   "url": "https://penciltale.in/illustrations/eco-carbon-footprint-path/"
+  },
+  {
+   "slug": "eco-climate-report-presentation",
+   "title": "Eco Climate Report Presentation",
+   "url": "https://penciltale.in/illustrations/eco-climate-report-presentation/"
+  },
+  {
+   "slug": "eco-electric-car-charging",
+   "title": "Eco Electric Car Charging",
+   "url": "https://penciltale.in/illustrations/eco-electric-car-charging/"
+  },
+  {
+   "slug": "eco-energy-saving-bulb-home",
+   "title": "Eco Energy Saving Bulb Home",
+   "url": "https://penciltale.in/illustrations/eco-energy-saving-bulb-home/"
+  },
+  {
+   "slug": "eco-forest-protection-ranger",
+   "title": "Eco Forest Protection Ranger",
+   "url": "https://penciltale.in/illustrations/eco-forest-protection-ranger/"
+  },
+  {
+   "slug": "eco-green-city-park",
+   "title": "Eco Green City Park",
+   "url": "https://penciltale.in/illustrations/eco-green-city-park/"
+  },
+  {
+   "slug": "eco-ocean-cleanup-boat",
+   "title": "Eco Ocean Cleanup Boat",
+   "url": "https://penciltale.in/illustrations/eco-ocean-cleanup-boat/"
+  },
+  {
+   "slug": "eco-organic-farm-rows",
+   "title": "Eco Organic Farm Rows",
+   "url": "https://penciltale.in/illustrations/eco-organic-farm-rows/"
+  },
+  {
+   "slug": "eco-rainwater-harvesting",
+   "title": "Eco Rainwater Harvesting",
+   "url": "https://penciltale.in/illustrations/eco-rainwater-harvesting/"
+  },
+  {
+   "slug": "eco-recycling-sorting",
+   "title": "Eco Recycling Sorting",
+   "url": "https://penciltale.in/illustrations/eco-recycling-sorting/"
+  },
+  {
+   "slug": "eco-reusable-bag-market",
+   "title": "Eco Reusable Bag Market",
+   "url": "https://penciltale.in/illustrations/eco-reusable-bag-market/"
+  },
+  {
+   "slug": "eco-solar-roof-home",
+   "title": "Eco Solar Roof Home",
+   "url": "https://penciltale.in/illustrations/eco-solar-roof-home/"
+  },
+  {
+   "slug": "eco-sustainable-packaging-box",
+   "title": "Eco Sustainable Packaging Box",
+   "url": "https://penciltale.in/illustrations/eco-sustainable-packaging-box/"
+  },
+  {
+   "slug": "eco-tree-planting-team",
+   "title": "Eco Tree Planting Team",
+   "url": "https://penciltale.in/illustrations/eco-tree-planting-team/"
+  },
+  {
+   "slug": "eco-water-conservation-drop",
+   "title": "Eco Water Conservation Drop",
+   "url": "https://penciltale.in/illustrations/eco-water-conservation-drop/"
+  },
+  {
+   "slug": "eco-wildlife-habitat-birds",
+   "title": "Eco Wildlife Habitat Birds",
+   "url": "https://penciltale.in/illustrations/eco-wildlife-habitat-birds/"
+  },
+  {
+   "slug": "eco-wind-turbines-hills",
+   "title": "Eco Wind Turbines Hills",
+   "url": "https://penciltale.in/illustrations/eco-wind-turbines-hills/"
+  },
+  {
+   "slug": "ecommerce-abandoned-cart-recov",
+   "title": "Ecommerce Abandoned Cart Recov",
+   "url": "https://penciltale.in/illustrations/ecommerce-abandoned-cart-recov/"
+  },
+  {
+   "slug": "ecommerce-checkout",
+   "title": "Ecommerce Checkout",
+   "url": "https://penciltale.in/illustrations/ecommerce-checkout/"
+  },
+  {
+   "slug": "ecommerce-coupon-discount-code",
+   "title": "Ecommerce Coupon Discount Code",
+   "url": "https://penciltale.in/illustrations/ecommerce-coupon-discount-code/"
+  },
+  {
+   "slug": "ecommerce-delivery-tracking",
+   "title": "Ecommerce Delivery Tracking",
+   "url": "https://penciltale.in/illustrations/ecommerce-delivery-tracking/"
+  },
+  {
+   "slug": "ecommerce-flash-sale-countdown",
+   "title": "Ecommerce Flash Sale Countdown",
+   "url": "https://penciltale.in/illustrations/ecommerce-flash-sale-countdown/"
+  },
+  {
+   "slug": "ecommerce-free-shipping",
+   "title": "Ecommerce Free Shipping",
+   "url": "https://penciltale.in/illustrations/ecommerce-free-shipping/"
+  },
+  {
+   "slug": "ecommerce-gift-card",
+   "title": "Ecommerce Gift Card",
+   "url": "https://penciltale.in/illustrations/ecommerce-gift-card/"
+  },
+  {
+   "slug": "ecommerce-inventory-stock",
+   "title": "Ecommerce Inventory Stock",
+   "url": "https://penciltale.in/illustrations/ecommerce-inventory-stock/"
+  },
+  {
+   "slug": "ecommerce-loyalty-rewards",
+   "title": "Ecommerce Loyalty Rewards",
+   "url": "https://penciltale.in/illustrations/ecommerce-loyalty-rewards/"
+  },
+  {
+   "slug": "ecommerce-loyalty-rewards-01",
+   "title": "Ecommerce Loyalty Rewards 01",
+   "url": "https://penciltale.in/illustrations/ecommerce-loyalty-rewards-01/"
+  },
+  {
+   "slug": "ecommerce-pre-order-launch-ast",
+   "title": "Ecommerce Pre Order Launch Ast",
+   "url": "https://penciltale.in/illustrations/ecommerce-pre-order-launch-ast/"
+  },
+  {
+   "slug": "ecommerce-product-comparison-a",
+   "title": "Ecommerce Product Comparison A",
+   "url": "https://penciltale.in/illustrations/ecommerce-product-comparison-a/"
+  },
+  {
+   "slug": "ecommerce-product-unboxing-ast",
+   "title": "Ecommerce Product Unboxing Ast",
+   "url": "https://penciltale.in/illustrations/ecommerce-product-unboxing-ast/"
+  },
+  {
+   "slug": "ecommerce-sale-offers",
+   "title": "Ecommerce Sale Offers",
+   "url": "https://penciltale.in/illustrations/ecommerce-sale-offers/"
+  },
+  {
+   "slug": "ecommerce-shopping-bag",
+   "title": "Ecommerce Shopping Bag",
+   "url": "https://penciltale.in/illustrations/ecommerce-shopping-bag/"
+  },
+  {
+   "slug": "ecommerce-size-guide-fitting-a",
+   "title": "Ecommerce Size Guide Fitting A",
+   "url": "https://penciltale.in/illustrations/ecommerce-size-guide-fitting-a/"
+  },
+  {
+   "slug": "ecommerce-store-setup",
+   "title": "Ecommerce Store Setup",
+   "url": "https://penciltale.in/illustrations/ecommerce-store-setup/"
+  },
+  {
+   "slug": "ecommerce-subscription-box",
+   "title": "Ecommerce Subscription Box",
+   "url": "https://penciltale.in/illustrations/ecommerce-subscription-box/"
+  },
+  {
+   "slug": "ecommerce-wishlist",
+   "title": "Ecommerce Wishlist",
+   "url": "https://penciltale.in/illustrations/ecommerce-wishlist/"
+  },
+  {
+   "slug": "elearning-video-lesson",
+   "title": "Elearning Video Lesson",
+   "url": "https://penciltale.in/illustrations/elearning-video-lesson/"
+  },
+  {
+   "slug": "email-campaign-open-tracking",
+   "title": "Email Campaign Open Tracking",
+   "url": "https://penciltale.in/illustrations/email-campaign-open-tracking/"
+  },
+  {
+   "slug": "email-newsletter-writing",
+   "title": "Email Newsletter Writing",
+   "url": "https://penciltale.in/illustrations/email-newsletter-writing/"
+  },
+  {
+   "slug": "email-subscriber-list-growth",
+   "title": "Email Subscriber List Growth",
+   "url": "https://penciltale.in/illustrations/email-subscriber-list-growth/"
+  },
+  {
+   "slug": "empty-cart-v2",
+   "title": "Empty Cart V2",
+   "url": "https://penciltale.in/illustrations/empty-cart-v2/"
+  },
+  {
+   "slug": "empty-inbox-freya-batch3-v2",
+   "title": "Empty Inbox Freya Batch3 V2",
+   "url": "https://penciltale.in/illustrations/empty-inbox-freya-batch3-v2/"
+  },
+  {
+   "slug": "empty-no-comments-yet",
+   "title": "Empty No Comments Yet",
+   "url": "https://penciltale.in/illustrations/empty-no-comments-yet/"
+  },
+  {
+   "slug": "empty-no-photos-yet",
+   "title": "Empty No Photos Yet",
+   "url": "https://penciltale.in/illustrations/empty-no-photos-yet/"
+  },
+  {
+   "slug": "empty-search-freya-batch3",
+   "title": "Empty Search Freya Batch3",
+   "url": "https://penciltale.in/illustrations/empty-search-freya-batch3/"
+  },
+  {
+   "slug": "error-access-denied-403",
+   "title": "Error Access Denied 403",
+   "url": "https://penciltale.in/illustrations/error-access-denied-403/"
+  },
+  {
+   "slug": "error-account-suspended",
+   "title": "Error Account Suspended",
+   "url": "https://penciltale.in/illustrations/error-account-suspended/"
+  },
+  {
+   "slug": "error-broken-image-link",
+   "title": "Error Broken Image Link",
+   "url": "https://penciltale.in/illustrations/error-broken-image-link/"
+  },
+  {
+   "slug": "error-broken-link-v3",
+   "title": "Error Broken Link V3",
+   "url": "https://penciltale.in/illustrations/error-broken-link-v3/"
+  },
+  {
+   "slug": "error-download-failed",
+   "title": "Error Download Failed",
+   "url": "https://penciltale.in/illustrations/error-download-failed/"
+  },
+  {
+   "slug": "error-file-not-found",
+   "title": "Error File Not Found",
+   "url": "https://penciltale.in/illustrations/error-file-not-found/"
+  },
+  {
+   "slug": "error-form-validation",
+   "title": "Error Form Validation",
+   "url": "https://penciltale.in/illustrations/error-form-validation/"
+  },
+  {
+   "slug": "error-maintenance",
+   "title": "Error Maintenance",
+   "url": "https://penciltale.in/illustrations/error-maintenance/"
+  },
+  {
+   "slug": "error-page-loading-slow",
+   "title": "Error Page Loading Slow",
+   "url": "https://penciltale.in/illustrations/error-page-loading-slow/"
+  },
+  {
+   "slug": "error-page-moved",
+   "title": "Error Page Moved",
+   "url": "https://penciltale.in/illustrations/error-page-moved/"
+  },
+  {
+   "slug": "error-server-offline",
+   "title": "Error Server Offline",
+   "url": "https://penciltale.in/illustrations/error-server-offline/"
+  },
+  {
+   "slug": "error-service-unavailable",
+   "title": "Error Service Unavailable",
+   "url": "https://penciltale.in/illustrations/error-service-unavailable/"
+  },
+  {
+   "slug": "error-session-expired",
+   "title": "Error Session Expired",
+   "url": "https://penciltale.in/illustrations/error-session-expired/"
+  },
+  {
+   "slug": "error-storage-full",
+   "title": "Error Storage Full",
+   "url": "https://penciltale.in/illustrations/error-storage-full/"
+  },
+  {
+   "slug": "error-update-required-2",
+   "title": "Error Update Required 2",
+   "url": "https://penciltale.in/illustrations/error-update-required-2/"
+  },
+  {
+   "slug": "errors-something-went-wrong",
+   "title": "Errors Something Went Wrong",
+   "url": "https://penciltale.in/illustrations/errors-something-went-wrong/"
+  },
+  {
+   "slug": "events-agenda-timeline",
+   "title": "Events Agenda Timeline",
+   "url": "https://penciltale.in/illustrations/events-agenda-timeline/"
+  },
+  {
+   "slug": "events-calendar-schedule-planning",
+   "title": "Events Calendar Schedule Planning",
+   "url": "https://penciltale.in/illustrations/events-calendar-schedule-planning/"
+  },
+  {
+   "slug": "events-conference-stage-talk",
+   "title": "Events Conference Stage Talk",
+   "url": "https://penciltale.in/illustrations/events-conference-stage-talk/"
+  },
+  {
+   "slug": "events-create-event-page",
+   "title": "Events Create Event Page",
+   "url": "https://penciltale.in/illustrations/events-create-event-page/"
+  },
+  {
+   "slug": "events-early-bird-offer",
+   "title": "Events Early Bird Offer",
+   "url": "https://penciltale.in/illustrations/events-early-bird-offer/"
+  },
+  {
+   "slug": "events-festival-outdoor-stage",
+   "title": "Events Festival Outdoor Stage",
+   "url": "https://penciltale.in/illustrations/events-festival-outdoor-stage/"
+  },
+  {
+   "slug": "events-group-booking-friends",
+   "title": "Events Group Booking Friends",
+   "url": "https://penciltale.in/illustrations/events-group-booking-friends/"
+  },
+  {
+   "slug": "events-networking-meetup",
+   "title": "Events Networking Meetup",
+   "url": "https://penciltale.in/illustrations/events-networking-meetup/"
+  },
+  {
+   "slug": "events-qr-checkin-entry",
+   "title": "Events Qr Checkin Entry",
+   "url": "https://penciltale.in/illustrations/events-qr-checkin-entry/"
+  },
+  {
+   "slug": "events-rsvp-invitation-envelope",
+   "title": "Events Rsvp Invitation Envelope",
+   "url": "https://penciltale.in/illustrations/events-rsvp-invitation-envelope/"
+  },
+  {
+   "slug": "events-sold-out-waitlist-alert",
+   "title": "Events Sold Out Waitlist Alert",
+   "url": "https://penciltale.in/illustrations/events-sold-out-waitlist-alert/"
+  },
+  {
+   "slug": "events-speaker-lineup-cards",
+   "title": "Events Speaker Lineup Cards",
+   "url": "https://penciltale.in/illustrations/events-speaker-lineup-cards/"
+  },
+  {
+   "slug": "events-team-organizing-checklist",
+   "title": "Events Team Organizing Checklist",
+   "url": "https://penciltale.in/illustrations/events-team-organizing-checklist/"
+  },
+  {
+   "slug": "events-thank-you-feedback",
+   "title": "Events Thank You Feedback",
+   "url": "https://penciltale.in/illustrations/events-thank-you-feedback/"
+  },
+  {
+   "slug": "events-ticket-booking-phone",
+   "title": "Events Ticket Booking Phone",
+   "url": "https://penciltale.in/illustrations/events-ticket-booking-phone/"
+  },
+  {
+   "slug": "events-venue-booking-hall",
+   "title": "Events Venue Booking Hall",
+   "url": "https://penciltale.in/illustrations/events-venue-booking-hall/"
+  },
+  {
+   "slug": "events-webinar-live-laptop",
+   "title": "Events Webinar Live Laptop",
+   "url": "https://penciltale.in/illustrations/events-webinar-live-laptop/"
+  },
+  {
+   "slug": "events-workshop-hands-on-table",
+   "title": "Events Workshop Hands On Table",
+   "url": "https://penciltale.in/illustrations/events-workshop-hands-on-table/"
+  },
+  {
+   "slug": "fashion-online-clothing-store",
+   "title": "Fashion Online Clothing Store",
+   "url": "https://penciltale.in/illustrations/fashion-online-clothing-store/"
+  },
+  {
+   "slug": "fashion-personal-stylist-consultation",
+   "title": "Fashion Personal Stylist Consultation",
+   "url": "https://penciltale.in/illustrations/fashion-personal-stylist-consultation/"
+  },
+  {
+   "slug": "fashion-seasonal-collection-launch",
+   "title": "Fashion Seasonal Collection Launch",
+   "url": "https://penciltale.in/illustrations/fashion-seasonal-collection-launch/"
+  },
+  {
+   "slug": "fashion-sustainable-clothing-rail",
+   "title": "Fashion Sustainable Clothing Rail",
+   "url": "https://penciltale.in/illustrations/fashion-sustainable-clothing-rail/"
+  },
+  {
+   "slug": "fashion-tailor-alteration-fitting",
+   "title": "Fashion Tailor Alteration Fitting",
+   "url": "https://penciltale.in/illustrations/fashion-tailor-alteration-fitting/"
+  },
+  {
+   "slug": "fashion-virtual-try-on-mirror",
+   "title": "Fashion Virtual Try On Mirror",
+   "url": "https://penciltale.in/illustrations/fashion-virtual-try-on-mirror/"
+  },
+  {
+   "slug": "feature-integrations-plugs",
+   "title": "Feature Integrations Plugs",
+   "url": "https://penciltale.in/illustrations/feature-integrations-plugs/"
+  },
+  {
+   "slug": "feature-secure-shield",
+   "title": "Feature Secure Shield",
+   "url": "https://penciltale.in/illustrations/feature-secure-shield/"
+  },
+  {
+   "slug": "feature-speed-gauge",
+   "title": "Feature Speed Gauge",
+   "url": "https://penciltale.in/illustrations/feature-speed-gauge/"
+  },
+  {
+   "slug": "file-archive-box",
+   "title": "File Archive Box",
+   "url": "https://penciltale.in/illustrations/file-archive-box/"
+  },
+  {
+   "slug": "file-backup-restore",
+   "title": "File Backup Restore",
+   "url": "https://penciltale.in/illustrations/file-backup-restore/"
+  },
+  {
+   "slug": "file-bulk-upload",
+   "title": "File Bulk Upload",
+   "url": "https://penciltale.in/illustrations/file-bulk-upload/"
+  },
+  {
+   "slug": "file-cloud-storage",
+   "title": "File Cloud Storage",
+   "url": "https://penciltale.in/illustrations/file-cloud-storage/"
+  },
+  {
+   "slug": "file-delete-trash",
+   "title": "File Delete Trash",
+   "url": "https://penciltale.in/illustrations/file-delete-trash/"
+  },
+  {
+   "slug": "file-download-progress",
+   "title": "File Download Progress",
+   "url": "https://penciltale.in/illustrations/file-download-progress/"
+  },
+  {
+   "slug": "file-drag-drop-upload",
+   "title": "File Drag Drop Upload",
+   "url": "https://penciltale.in/illustrations/file-drag-drop-upload/"
+  },
+  {
+   "slug": "file-folder-organise",
+   "title": "File Folder Organise",
+   "url": "https://penciltale.in/illustrations/file-folder-organise/"
+  },
+  {
+   "slug": "file-password-protect",
+   "title": "File Password Protect",
+   "url": "https://penciltale.in/illustrations/file-password-protect/"
+  },
+  {
+   "slug": "file-search-find",
+   "title": "File Search Find",
+   "url": "https://penciltale.in/illustrations/file-search-find/"
+  },
+  {
+   "slug": "file-share-link",
+   "title": "File Share Link",
+   "url": "https://penciltale.in/illustrations/file-share-link/"
+  },
+  {
+   "slug": "file-share-team",
+   "title": "File Share Team",
+   "url": "https://penciltale.in/illustrations/file-share-team/"
+  },
+  {
+   "slug": "file-sharing",
+   "title": "File Sharing",
+   "url": "https://penciltale.in/illustrations/file-sharing/"
+  },
+  {
+   "slug": "file-storage-full",
+   "title": "File Storage Full",
+   "url": "https://penciltale.in/illustrations/file-storage-full/"
+  },
+  {
+   "slug": "file-sync-devices",
+   "title": "File Sync Devices",
+   "url": "https://penciltale.in/illustrations/file-sync-devices/"
+  },
+  {
+   "slug": "file-transfer-between-devices",
+   "title": "File Transfer Between Devices",
+   "url": "https://penciltale.in/illustrations/file-transfer-between-devices/"
+  },
+  {
+   "slug": "file-upload-cloud",
+   "title": "File Upload Cloud",
+   "url": "https://penciltale.in/illustrations/file-upload-cloud/"
+  },
+  {
+   "slug": "file-upload-complete",
+   "title": "File Upload Complete",
+   "url": "https://penciltale.in/illustrations/file-upload-complete/"
+  },
+  {
+   "slug": "file-version-history",
+   "title": "File Version History",
+   "url": "https://penciltale.in/illustrations/file-version-history/"
+  },
+  {
+   "slug": "fintech-credit-score",
+   "title": "Fintech Credit Score",
+   "url": "https://penciltale.in/illustrations/fintech-credit-score/"
+  },
+  {
+   "slug": "fintech-crypto-wallet",
+   "title": "Fintech Crypto Wallet",
+   "url": "https://penciltale.in/illustrations/fintech-crypto-wallet/"
+  },
+  {
+   "slug": "fintech-investment-portfolio",
+   "title": "Fintech Investment Portfolio",
+   "url": "https://penciltale.in/illustrations/fintech-investment-portfolio/"
+  },
+  {
+   "slug": "fintech-stock-chart",
+   "title": "Fintech Stock Chart",
+   "url": "https://penciltale.in/illustrations/fintech-stock-chart/"
+  },
+  {
+   "slug": "fitness-app-tracking",
+   "title": "Fitness App Tracking",
+   "url": "https://penciltale.in/illustrations/fitness-app-tracking/"
+  },
+  {
+   "slug": "fitness-gym-weights",
+   "title": "Fitness Gym Weights",
+   "url": "https://penciltale.in/illustrations/fitness-gym-weights/"
+  },
+  {
+   "slug": "fitness-health-tracking",
+   "title": "Fitness Health Tracking",
+   "url": "https://penciltale.in/illustrations/fitness-health-tracking/"
+  },
+  {
+   "slug": "fitness-nutrition-meal-plan",
+   "title": "Fitness Nutrition Meal Plan",
+   "url": "https://penciltale.in/illustrations/fitness-nutrition-meal-plan/"
+  },
+  {
+   "slug": "fitness-personal-trainer",
+   "title": "Fitness Personal Trainer",
+   "url": "https://penciltale.in/illustrations/fitness-personal-trainer/"
+  },
+  {
+   "slug": "fitness-running-track",
+   "title": "Fitness Running Track",
+   "url": "https://penciltale.in/illustrations/fitness-running-track/"
+  },
+  {
+   "slug": "fitness-workout-home",
+   "title": "Fitness Workout Home",
+   "url": "https://penciltale.in/illustrations/fitness-workout-home/"
+  },
+  {
+   "slug": "fitness-yoga-pose",
+   "title": "Fitness Yoga Pose",
+   "url": "https://penciltale.in/illustrations/fitness-yoga-pose/"
+  },
+  {
+   "slug": "food-bakery-bread",
+   "title": "Food Bakery Bread",
+   "url": "https://penciltale.in/illustrations/food-bakery-bread/"
+  },
+  {
+   "slug": "food-cafe-coffee",
+   "title": "Food Cafe Coffee",
+   "url": "https://penciltale.in/illustrations/food-cafe-coffee/"
+  },
+  {
+   "slug": "food-catering-event",
+   "title": "Food Catering Event",
+   "url": "https://penciltale.in/illustrations/food-catering-event/"
+  },
+  {
+   "slug": "food-chef-plating",
+   "title": "Food Chef Plating",
+   "url": "https://penciltale.in/illustrations/food-chef-plating/"
+  },
+  {
+   "slug": "food-delivery-app",
+   "title": "Food Delivery App",
+   "url": "https://penciltale.in/illustrations/food-delivery-app/"
+  },
+  {
+   "slug": "food-delivery-rider",
+   "title": "Food Delivery Rider",
+   "url": "https://penciltale.in/illustrations/food-delivery-rider/"
+  },
+  {
+   "slug": "food-dining-family",
+   "title": "Food Dining Family",
+   "url": "https://penciltale.in/illustrations/food-dining-family/"
+  },
+  {
+   "slug": "food-farm-vegetables",
+   "title": "Food Farm Vegetables",
+   "url": "https://penciltale.in/illustrations/food-farm-vegetables/"
+  },
+  {
+   "slug": "food-grocery-basket",
+   "title": "Food Grocery Basket",
+   "url": "https://penciltale.in/illustrations/food-grocery-basket/"
+  },
+  {
+   "slug": "food-healthy-bowl",
+   "title": "Food Healthy Bowl",
+   "url": "https://penciltale.in/illustrations/food-healthy-bowl/"
+  },
+  {
+   "slug": "food-kitchen-tools",
+   "title": "Food Kitchen Tools",
+   "url": "https://penciltale.in/illustrations/food-kitchen-tools/"
+  },
+  {
+   "slug": "food-menu-tablet",
+   "title": "Food Menu Tablet",
+   "url": "https://penciltale.in/illustrations/food-menu-tablet/"
+  },
+  {
+   "slug": "food-online-order-phone",
+   "title": "Food Online Order Phone",
+   "url": "https://penciltale.in/illustrations/food-online-order-phone/"
+  },
+  {
+   "slug": "food-pizza-oven",
+   "title": "Food Pizza Oven",
+   "url": "https://penciltale.in/illustrations/food-pizza-oven/"
+  },
+  {
+   "slug": "food-recipe-cooking",
+   "title": "Food Recipe Cooking",
+   "url": "https://penciltale.in/illustrations/food-recipe-cooking/"
+  },
+  {
+   "slug": "food-restaurant-hero",
+   "title": "Food Restaurant Hero",
+   "url": "https://penciltale.in/illustrations/food-restaurant-hero/"
+  },
+  {
+   "slug": "food-review-rating",
+   "title": "Food Review Rating",
+   "url": "https://penciltale.in/illustrations/food-review-rating/"
+  },
+  {
+   "slug": "food-street-food-stall",
+   "title": "Food Street Food Stall",
+   "url": "https://penciltale.in/illustrations/food-street-food-stall/"
+  },
+  {
+   "slug": "food-table-reservation",
+   "title": "Food Table Reservation",
+   "url": "https://penciltale.in/illustrations/food-table-reservation/"
+  },
+  {
+   "slug": "forgot-password-odette-batch3",
+   "title": "Forgot Password Odette Batch3",
+   "url": "https://penciltale.in/illustrations/forgot-password-odette-batch3/"
+  },
+  {
+   "slug": "form-validation-error",
+   "title": "Form Validation Error",
+   "url": "https://penciltale.in/illustrations/form-validation-error/"
+  },
+  {
+   "slug": "freelancer-laptop-plants",
+   "title": "Freelancer Laptop Plants",
+   "url": "https://penciltale.in/illustrations/freelancer-laptop-plants/"
+  },
+  {
+   "slug": "geography-globe-class",
+   "title": "Geography Globe Class",
+   "url": "https://penciltale.in/illustrations/geography-globe-class/"
+  },
+  {
+   "slug": "graduation-certificate",
+   "title": "Graduation Certificate",
+   "url": "https://penciltale.in/illustrations/graduation-certificate/"
+  },
+  {
+   "slug": "growth-ab-test-experiment",
+   "title": "Growth Ab Test Experiment",
+   "url": "https://penciltale.in/illustrations/growth-ab-test-experiment/"
+  },
+  {
+   "slug": "growth-kpi-cards",
+   "title": "Growth Kpi Cards",
+   "url": "https://penciltale.in/illustrations/growth-kpi-cards/"
+  },
+  {
+   "slug": "growth-landing-page-optimization",
+   "title": "Growth Landing Page Optimization",
+   "url": "https://penciltale.in/illustrations/growth-landing-page-optimization/"
+  },
+  {
+   "slug": "growth-referral-program-launch",
+   "title": "Growth Referral Program Launch",
+   "url": "https://penciltale.in/illustrations/growth-referral-program-launch/"
+  },
+  {
+   "slug": "growth-revenue-chart",
+   "title": "Growth Revenue Chart",
+   "url": "https://penciltale.in/illustrations/growth-revenue-chart/"
+  },
+  {
+   "slug": "growth-target-goal",
+   "title": "Growth Target Goal",
+   "url": "https://penciltale.in/illustrations/growth-target-goal/"
+  },
+  {
+   "slug": "health-dental-care",
+   "title": "Health Dental Care",
+   "url": "https://penciltale.in/illustrations/health-dental-care/"
+  },
+  {
+   "slug": "health-doctor-consultation",
+   "title": "Health Doctor Consultation",
+   "url": "https://penciltale.in/illustrations/health-doctor-consultation/"
+  },
+  {
+   "slug": "health-emergency-care",
+   "title": "Health Emergency Care",
+   "url": "https://penciltale.in/illustrations/health-emergency-care/"
+  },
+  {
+   "slug": "health-eye-checkup",
+   "title": "Health Eye Checkup",
+   "url": "https://penciltale.in/illustrations/health-eye-checkup/"
+  },
+  {
+   "slug": "health-fitness-tracking",
+   "title": "Health Fitness Tracking",
+   "url": "https://penciltale.in/illustrations/health-fitness-tracking/"
+  },
+  {
+   "slug": "health-health-insurance-shield",
+   "title": "Health Health Insurance Shield",
+   "url": "https://penciltale.in/illustrations/health-health-insurance-shield/"
+  },
+  {
+   "slug": "health-heart-checkup",
+   "title": "Health Heart Checkup",
+   "url": "https://penciltale.in/illustrations/health-heart-checkup/"
+  },
+  {
+   "slug": "health-medical-report",
+   "title": "Health Medical Report",
+   "url": "https://penciltale.in/illustrations/health-medical-report/"
+  },
+  {
+   "slug": "health-mental-health-calm",
+   "title": "Health Mental Health Calm",
+   "url": "https://penciltale.in/illustrations/health-mental-health-calm/"
+  },
+  {
+   "slug": "health-nutrition-plate",
+   "title": "Health Nutrition Plate",
+   "url": "https://penciltale.in/illustrations/health-nutrition-plate/"
+  },
+  {
+   "slug": "health-pharmacy-medicine",
+   "title": "Health Pharmacy Medicine",
+   "url": "https://penciltale.in/illustrations/health-pharmacy-medicine/"
+  },
+  {
+   "slug": "health-physiotherapy",
+   "title": "Health Physiotherapy",
+   "url": "https://penciltale.in/illustrations/health-physiotherapy/"
+  },
+  {
+   "slug": "health-sleep-wellness",
+   "title": "Health Sleep Wellness",
+   "url": "https://penciltale.in/illustrations/health-sleep-wellness/"
+  },
+  {
+   "slug": "health-telemedicine-call",
+   "title": "Health Telemedicine Call",
+   "url": "https://penciltale.in/illustrations/health-telemedicine-call/"
+  },
+  {
+   "slug": "health-therapy-session",
+   "title": "Health Therapy Session",
+   "url": "https://penciltale.in/illustrations/health-therapy-session/"
+  },
+  {
+   "slug": "health-vaccination-care",
+   "title": "Health Vaccination Care",
+   "url": "https://penciltale.in/illustrations/health-vaccination-care/"
+  },
+  {
+   "slug": "health-wellness-app",
+   "title": "Health Wellness App",
+   "url": "https://penciltale.in/illustrations/health-wellness-app/"
+  },
+  {
+   "slug": "health-yoga-stretch",
+   "title": "Health Yoga Stretch",
+   "url": "https://penciltale.in/illustrations/health-yoga-stretch/"
+  },
+  {
+   "slug": "hiring-interview-call",
+   "title": "Hiring Interview Call",
+   "url": "https://penciltale.in/illustrations/hiring-interview-call/"
+  },
+  {
+   "slug": "hiring-welcome-team",
+   "title": "Hiring Welcome Team",
+   "url": "https://penciltale.in/illustrations/hiring-welcome-team/"
+  },
+  {
+   "slug": "history-timeline-scroll",
+   "title": "History Timeline Scroll",
+   "url": "https://penciltale.in/illustrations/history-timeline-scroll/"
+  },
+  {
+   "slug": "hollow-wallet-empty-wallet",
+   "title": "Hollow Wallet Empty Wallet",
+   "url": "https://penciltale.in/illustrations/hollow-wallet-empty-wallet/"
+  },
+  {
+   "slug": "home-apartment-building",
+   "title": "Home Apartment Building",
+   "url": "https://penciltale.in/illustrations/home-apartment-building/"
+  },
+  {
+   "slug": "home-balcony-plants",
+   "title": "Home Balcony Plants",
+   "url": "https://penciltale.in/illustrations/home-balcony-plants/"
+  },
+  {
+   "slug": "home-bathroom-routine",
+   "title": "Home Bathroom Routine",
+   "url": "https://penciltale.in/illustrations/home-bathroom-routine/"
+  },
+  {
+   "slug": "home-bedroom-rest",
+   "title": "Home Bedroom Rest",
+   "url": "https://penciltale.in/illustrations/home-bedroom-rest/"
+  },
+  {
+   "slug": "home-cleaning-tidy",
+   "title": "Home Cleaning Tidy",
+   "url": "https://penciltale.in/illustrations/home-cleaning-tidy/"
+  },
+  {
+   "slug": "home-dining-family",
+   "title": "Home Dining Family",
+   "url": "https://penciltale.in/illustrations/home-dining-family/"
+  },
+  {
+   "slug": "home-entryway-welcome",
+   "title": "Home Entryway Welcome",
+   "url": "https://penciltale.in/illustrations/home-entryway-welcome/"
+  },
+  {
+   "slug": "home-fireplace-evening",
+   "title": "Home Fireplace Evening",
+   "url": "https://penciltale.in/illustrations/home-fireplace-evening/"
+  },
+  {
+   "slug": "home-garden-terrace",
+   "title": "Home Garden Terrace",
+   "url": "https://penciltale.in/illustrations/home-garden-terrace/"
+  },
+  {
+   "slug": "home-home-office-desk",
+   "title": "Home Home Office Desk",
+   "url": "https://penciltale.in/illustrations/home-home-office-desk/"
+  },
+  {
+   "slug": "home-kids-room",
+   "title": "Home Kids Room",
+   "url": "https://penciltale.in/illustrations/home-kids-room/"
+  },
+  {
+   "slug": "home-kitchen-cooking",
+   "title": "Home Kitchen Cooking",
+   "url": "https://penciltale.in/illustrations/home-kitchen-cooking/"
+  },
+  {
+   "slug": "home-living-room-sofa",
+   "title": "Home Living Room Sofa",
+   "url": "https://penciltale.in/illustrations/home-living-room-sofa/"
+  },
+  {
+   "slug": "home-moving-boxes",
+   "title": "Home Moving Boxes",
+   "url": "https://penciltale.in/illustrations/home-moving-boxes/"
+  },
+  {
+   "slug": "home-reading-corner",
+   "title": "Home Reading Corner",
+   "url": "https://penciltale.in/illustrations/home-reading-corner/"
+  },
+  {
+   "slug": "home-renovation-paint",
+   "title": "Home Renovation Paint",
+   "url": "https://penciltale.in/illustrations/home-renovation-paint/"
+  },
+  {
+   "slug": "home-smart-lighting",
+   "title": "Home Smart Lighting",
+   "url": "https://penciltale.in/illustrations/home-smart-lighting/"
+  },
+  {
+   "slug": "home-wardrobe-organise",
+   "title": "Home Wardrobe Organise",
+   "url": "https://penciltale.in/illustrations/home-wardrobe-organise/"
+  },
+  {
+   "slug": "homework-planner-calendar",
+   "title": "Homework Planner Calendar",
+   "url": "https://penciltale.in/illustrations/homework-planner-calendar/"
+  },
+  {
+   "slug": "invitation-accepted",
+   "title": "Invitation Accepted",
+   "url": "https://penciltale.in/illustrations/invitation-accepted/"
+  },
+  {
+   "slug": "jobs-career-change-path",
+   "title": "Jobs Career Change Path",
+   "url": "https://penciltale.in/illustrations/jobs-career-change-path/"
+  },
+  {
+   "slug": "jobs-career-ladder",
+   "title": "Jobs Career Ladder",
+   "url": "https://penciltale.in/illustrations/jobs-career-ladder/"
+  },
+  {
+   "slug": "jobs-freelance-client",
+   "title": "Jobs Freelance Client",
+   "url": "https://penciltale.in/illustrations/jobs-freelance-client/"
+  },
+  {
+   "slug": "jobs-hiring-manager",
+   "title": "Jobs Hiring Manager",
+   "url": "https://penciltale.in/illustrations/jobs-hiring-manager/"
+  },
+  {
+   "slug": "jobs-intern-learning",
+   "title": "Jobs Intern Learning",
+   "url": "https://penciltale.in/illustrations/jobs-intern-learning/"
+  },
+  {
+   "slug": "jobs-interview-handshake",
+   "title": "Jobs Interview Handshake",
+   "url": "https://penciltale.in/illustrations/jobs-interview-handshake/"
+  },
+  {
+   "slug": "jobs-job-fair-booth",
+   "title": "Jobs Job Fair Booth",
+   "url": "https://penciltale.in/illustrations/jobs-job-fair-booth/"
+  },
+  {
+   "slug": "jobs-mentor-guidance",
+   "title": "Jobs Mentor Guidance",
+   "url": "https://penciltale.in/illustrations/jobs-mentor-guidance/"
+  },
+  {
+   "slug": "jobs-offer-letter",
+   "title": "Jobs Offer Letter",
+   "url": "https://penciltale.in/illustrations/jobs-offer-letter/"
+  },
+  {
+   "slug": "jobs-portfolio-present",
+   "title": "Jobs Portfolio Present",
+   "url": "https://penciltale.in/illustrations/jobs-portfolio-present/"
+  },
+  {
+   "slug": "jobs-promotion-celebration",
+   "title": "Jobs Promotion Celebration",
+   "url": "https://penciltale.in/illustrations/jobs-promotion-celebration/"
+  },
+  {
+   "slug": "jobs-remote-application",
+   "title": "Jobs Remote Application",
+   "url": "https://penciltale.in/illustrations/jobs-remote-application/"
+  },
+  {
+   "slug": "jobs-resume-review",
+   "title": "Jobs Resume Review",
+   "url": "https://penciltale.in/illustrations/jobs-resume-review/"
+  },
+  {
+   "slug": "jobs-salary-negotiation",
+   "title": "Jobs Salary Negotiation",
+   "url": "https://penciltale.in/illustrations/jobs-salary-negotiation/"
+  },
+  {
+   "slug": "jobs-search-laptop",
+   "title": "Jobs Search Laptop",
+   "url": "https://penciltale.in/illustrations/jobs-search-laptop/"
+  },
+  {
+   "slug": "jobs-skill-workshop",
+   "title": "Jobs Skill Workshop",
+   "url": "https://penciltale.in/illustrations/jobs-skill-workshop/"
+  },
+  {
+   "slug": "jobs-team-onboarding",
+   "title": "Jobs Team Onboarding",
+   "url": "https://penciltale.in/illustrations/jobs-team-onboarding/"
+  },
+  {
+   "slug": "jobs-work-life-balance",
+   "title": "Jobs Work Life Balance",
+   "url": "https://penciltale.in/illustrations/jobs-work-life-balance/"
+  },
+  {
+   "slug": "knowledge-base-articles",
+   "title": "Knowledge Base Articles",
+   "url": "https://penciltale.in/illustrations/knowledge-base-articles/"
+  },
+  {
+   "slug": "language-learning-speech",
+   "title": "Language Learning Speech",
+   "url": "https://penciltale.in/illustrations/language-learning-speech/"
+  },
+  {
+   "slug": "legal-agreement-handshake",
+   "title": "Legal Agreement Handshake",
+   "url": "https://penciltale.in/illustrations/legal-agreement-handshake/"
+  },
+  {
+   "slug": "legal-compliance-checklist",
+   "title": "Legal Compliance Checklist",
+   "url": "https://penciltale.in/illustrations/legal-compliance-checklist/"
+  },
+  {
+   "slug": "legal-contract-signing",
+   "title": "Legal Contract Signing",
+   "url": "https://penciltale.in/illustrations/legal-contract-signing/"
+  },
+  {
+   "slug": "legal-copyright-protection",
+   "title": "Legal Copyright Protection",
+   "url": "https://penciltale.in/illustrations/legal-copyright-protection/"
+  },
+  {
+   "slug": "legal-court-gavel",
+   "title": "Legal Court Gavel",
+   "url": "https://penciltale.in/illustrations/legal-court-gavel/"
+  },
+  {
+   "slug": "legal-court-hearing",
+   "title": "Legal Court Hearing",
+   "url": "https://penciltale.in/illustrations/legal-court-hearing/"
+  },
+  {
+   "slug": "legal-data-privacy-lock",
+   "title": "Legal Data Privacy Lock",
+   "url": "https://penciltale.in/illustrations/legal-data-privacy-lock/"
+  },
+  {
+   "slug": "legal-dispute-resolution",
+   "title": "Legal Dispute Resolution",
+   "url": "https://penciltale.in/illustrations/legal-dispute-resolution/"
+  },
+  {
+   "slug": "legal-esignature-tablet",
+   "title": "Legal Esignature Tablet",
+   "url": "https://penciltale.in/illustrations/legal-esignature-tablet/"
+  },
+  {
+   "slug": "legal-law-books-scales",
+   "title": "Legal Law Books Scales",
+   "url": "https://penciltale.in/illustrations/legal-law-books-scales/"
+  },
+  {
+   "slug": "legal-lawyer-consultation",
+   "title": "Legal Lawyer Consultation",
+   "url": "https://penciltale.in/illustrations/legal-lawyer-consultation/"
+  },
+  {
+   "slug": "legal-license-certificate",
+   "title": "Legal License Certificate",
+   "url": "https://penciltale.in/illustrations/legal-license-certificate/"
+  },
+  {
+   "slug": "legal-notary-stamp",
+   "title": "Legal Notary Stamp",
+   "url": "https://penciltale.in/illustrations/legal-notary-stamp/"
+  },
+  {
+   "slug": "legal-policy-umbrella",
+   "title": "Legal Policy Umbrella",
+   "url": "https://penciltale.in/illustrations/legal-policy-umbrella/"
+  },
+  {
+   "slug": "legal-privacy-shield-doc",
+   "title": "Legal Privacy Shield Doc",
+   "url": "https://penciltale.in/illustrations/legal-privacy-shield-doc/"
+  },
+  {
+   "slug": "legal-terms-document",
+   "title": "Legal Terms Document",
+   "url": "https://penciltale.in/illustrations/legal-terms-document/"
+  },
+  {
+   "slug": "legal-trademark-badge",
+   "title": "Legal Trademark Badge",
+   "url": "https://penciltale.in/illustrations/legal-trademark-badge/"
+  },
+  {
+   "slug": "legal-will-document",
+   "title": "Legal Will Document",
+   "url": "https://penciltale.in/illustrations/legal-will-document/"
+  },
+  {
+   "slug": "level-up-achievement",
+   "title": "Level Up Achievement",
+   "url": "https://penciltale.in/illustrations/level-up-achievement/"
+  },
+  {
+   "slug": "library-reading-stack",
+   "title": "Library Reading Stack",
+   "url": "https://penciltale.in/illustrations/library-reading-stack/"
+  },
+  {
+   "slug": "login-access-badge-odette-batch3",
+   "title": "Login Access Badge Odette Batch3",
+   "url": "https://penciltale.in/illustrations/login-access-badge-odette-batch3/"
+  },
+  {
+   "slug": "login-account-account-recovery",
+   "title": "Login Account Account Recovery",
+   "url": "https://penciltale.in/illustrations/login-account-account-recovery/"
+  },
+  {
+   "slug": "login-account-biometric-login",
+   "title": "Login Account Biometric Login",
+   "url": "https://penciltale.in/illustrations/login-account-biometric-login/"
+  },
+  {
+   "slug": "login-account-change-password",
+   "title": "Login Account Change Password",
+   "url": "https://penciltale.in/illustrations/login-account-change-password/"
+  },
+  {
+   "slug": "login-account-delete-account",
+   "title": "Login Account Delete Account",
+   "url": "https://penciltale.in/illustrations/login-account-delete-account/"
+  },
+  {
+   "slug": "login-account-email-verification",
+   "title": "Login Account Email Verification",
+   "url": "https://penciltale.in/illustrations/login-account-email-verification/"
+  },
+  {
+   "slug": "login-account-guest-checkout-account",
+   "title": "Login Account Guest Checkout Account",
+   "url": "https://penciltale.in/illustrations/login-account-guest-checkout-account/"
+  },
+  {
+   "slug": "login-account-linking",
+   "title": "Login Account Linking",
+   "url": "https://penciltale.in/illustrations/login-account-linking/"
+  },
+  {
+   "slug": "login-account-session-security-devices",
+   "title": "Login Account Session Security Devices",
+   "url": "https://penciltale.in/illustrations/login-account-session-security-devices/"
+  },
+  {
+   "slug": "login-account-settings",
+   "title": "Login Account Settings",
+   "url": "https://penciltale.in/illustrations/login-account-settings/"
+  },
+  {
+   "slug": "login-account-social-login",
+   "title": "Login Account Social Login",
+   "url": "https://penciltale.in/illustrations/login-account-social-login/"
+  },
+  {
+   "slug": "login-logout-everywhere",
+   "title": "Login Logout Everywhere",
+   "url": "https://penciltale.in/illustrations/login-logout-everywhere/"
+  },
+  {
+   "slug": "login-odette",
+   "title": "Login Odette",
+   "url": "https://penciltale.in/illustrations/login-odette/"
+  },
+  {
+   "slug": "login-privacy-consent",
+   "title": "Login Privacy Consent",
+   "url": "https://penciltale.in/illustrations/login-privacy-consent/"
+  },
+  {
+   "slug": "lost-path",
+   "title": "Lost Path",
+   "url": "https://penciltale.in/illustrations/lost-path/"
+  },
+  {
+   "slug": "m-login-active-sessions",
+   "title": "M Login Active Sessions",
+   "url": "https://penciltale.in/illustrations/m-login-active-sessions/"
+  },
+  {
+   "slug": "magic-link-login",
+   "title": "Magic Link Login",
+   "url": "https://penciltale.in/illustrations/magic-link-login/"
+  },
+  {
+   "slug": "magic-link-login-2",
+   "title": "Magic Link Login 2",
+   "url": "https://penciltale.in/illustrations/magic-link-login-2/"
+  },
+  {
+   "slug": "map-heatmap-areas",
+   "title": "Map Heatmap Areas",
+   "url": "https://penciltale.in/illustrations/map-heatmap-areas/"
+  },
+  {
+   "slug": "map-location-pin",
+   "title": "Map Location Pin",
+   "url": "https://penciltale.in/illustrations/map-location-pin/"
+  },
+  {
+   "slug": "map-multiple-pins",
+   "title": "Map Multiple Pins",
+   "url": "https://penciltale.in/illustrations/map-multiple-pins/"
+  },
+  {
+   "slug": "map-search-area",
+   "title": "Map Search Area",
+   "url": "https://penciltale.in/illustrations/map-search-area/"
+  },
+  {
+   "slug": "map-store-locator",
+   "title": "Map Store Locator",
+   "url": "https://penciltale.in/illustrations/map-store-locator/"
+  },
+  {
+   "slug": "map-street-view",
+   "title": "Map Street View",
+   "url": "https://penciltale.in/illustrations/map-street-view/"
+  },
+  {
+   "slug": "marketing-ad-creative-review",
+   "title": "Marketing Ad Creative Review",
+   "url": "https://penciltale.in/illustrations/marketing-ad-creative-review/"
+  },
+  {
+   "slug": "marketing-audience-targeting",
+   "title": "Marketing Audience Targeting",
+   "url": "https://penciltale.in/illustrations/marketing-audience-targeting/"
+  },
+  {
+   "slug": "marketing-campaign-planning-board",
+   "title": "Marketing Campaign Planning Board",
+   "url": "https://penciltale.in/illustrations/marketing-campaign-planning-board/"
+  },
+  {
+   "slug": "marketing-megaphone-announcement",
+   "title": "Marketing Megaphone Announcement",
+   "url": "https://penciltale.in/illustrations/marketing-megaphone-announcement/"
+  },
+  {
+   "slug": "math-geometry-board",
+   "title": "Math Geometry Board",
+   "url": "https://penciltale.in/illustrations/math-geometry-board/"
+  },
+  {
+   "slug": "meeting-call-headset",
+   "title": "Meeting Call Headset",
+   "url": "https://penciltale.in/illustrations/meeting-call-headset/"
+  },
+  {
+   "slug": "meeting-standup-circle",
+   "title": "Meeting Standup Circle",
+   "url": "https://penciltale.in/illustrations/meeting-standup-circle/"
+  },
+  {
+   "slug": "meeting-video-grid",
+   "title": "Meeting Video Grid",
+   "url": "https://penciltale.in/illustrations/meeting-video-grid/"
+  },
+  {
+   "slug": "meeting-whiteboard",
+   "title": "Meeting Whiteboard",
+   "url": "https://penciltale.in/illustrations/meeting-whiteboard/"
+  },
+  {
+   "slug": "milestone-reached",
+   "title": "Milestone Reached",
+   "url": "https://penciltale.in/illustrations/milestone-reached/"
+  },
+  {
+   "slug": "mobile-app-download",
+   "title": "Mobile App Download",
+   "url": "https://penciltale.in/illustrations/mobile-app-download/"
+  },
+  {
+   "slug": "music-band-rehearsal",
+   "title": "Music Band Rehearsal",
+   "url": "https://penciltale.in/illustrations/music-band-rehearsal/"
+  },
+  {
+   "slug": "music-dance-performance",
+   "title": "Music Dance Performance",
+   "url": "https://penciltale.in/illustrations/music-dance-performance/"
+  },
+  {
+   "slug": "music-dj-party",
+   "title": "Music Dj Party",
+   "url": "https://penciltale.in/illustrations/music-dj-party/"
+  },
+  {
+   "slug": "music-festival-crowd",
+   "title": "Music Festival Crowd",
+   "url": "https://penciltale.in/illustrations/music-festival-crowd/"
+  },
+  {
+   "slug": "music-guitar-lesson",
+   "title": "Music Guitar Lesson",
+   "url": "https://penciltale.in/illustrations/music-guitar-lesson/"
+  },
+  {
+   "slug": "music-headphones-listening",
+   "title": "Music Headphones Listening",
+   "url": "https://penciltale.in/illustrations/music-headphones-listening/"
+  },
+  {
+   "slug": "music-instrument-shop",
+   "title": "Music Instrument Shop",
+   "url": "https://penciltale.in/illustrations/music-instrument-shop/"
+  },
+  {
+   "slug": "music-karaoke-night",
+   "title": "Music Karaoke Night",
+   "url": "https://penciltale.in/illustrations/music-karaoke-night/"
+  },
+  {
+   "slug": "music-lesson-guitar",
+   "title": "Music Lesson Guitar",
+   "url": "https://penciltale.in/illustrations/music-lesson-guitar/"
+  },
+  {
+   "slug": "music-live-concert",
+   "title": "Music Live Concert",
+   "url": "https://penciltale.in/illustrations/music-live-concert/"
+  },
+  {
+   "slug": "music-music-production",
+   "title": "Music Music Production",
+   "url": "https://penciltale.in/illustrations/music-music-production/"
+  },
+  {
+   "slug": "music-online-course",
+   "title": "Music Online Course",
+   "url": "https://penciltale.in/illustrations/music-online-course/"
+  },
+  {
+   "slug": "music-piano-practice",
+   "title": "Music Piano Practice",
+   "url": "https://penciltale.in/illustrations/music-piano-practice/"
+  },
+  {
+   "slug": "music-playlist-sharing",
+   "title": "Music Playlist Sharing",
+   "url": "https://penciltale.in/illustrations/music-playlist-sharing/"
+  },
+  {
+   "slug": "music-podcast-recording",
+   "title": "Music Podcast Recording",
+   "url": "https://penciltale.in/illustrations/music-podcast-recording/"
+  },
+  {
+   "slug": "music-radio-host",
+   "title": "Music Radio Host",
+   "url": "https://penciltale.in/illustrations/music-radio-host/"
+  },
+  {
+   "slug": "music-singer-microphone",
+   "title": "Music Singer Microphone",
+   "url": "https://penciltale.in/illustrations/music-singer-microphone/"
+  },
+  {
+   "slug": "music-streaming-app",
+   "title": "Music Streaming App",
+   "url": "https://penciltale.in/illustrations/music-streaming-app/"
+  },
+  {
+   "slug": "music-ticket-booking",
+   "title": "Music Ticket Booking",
+   "url": "https://penciltale.in/illustrations/music-ticket-booking/"
+  },
+  {
+   "slug": "music-vinyl-player",
+   "title": "Music Vinyl Player",
+   "url": "https://penciltale.in/illustrations/music-vinyl-player/"
+  },
+  {
+   "slug": "no-internet-connection",
+   "title": "No Internet Connection",
+   "url": "https://penciltale.in/illustrations/no-internet-connection/"
+  },
+  {
+   "slug": "notification-banner-alert",
+   "title": "Notification Banner Alert",
+   "url": "https://penciltale.in/illustrations/notification-banner-alert/"
+  },
+  {
+   "slug": "notification-bell-badge",
+   "title": "Notification Bell Badge",
+   "url": "https://penciltale.in/illustrations/notification-bell-badge/"
+  },
+  {
+   "slug": "notification-center-list",
+   "title": "Notification Center List",
+   "url": "https://penciltale.in/illustrations/notification-center-list/"
+  },
+  {
+   "slug": "notification-chat-message",
+   "title": "Notification Chat Message",
+   "url": "https://penciltale.in/illustrations/notification-chat-message/"
+  },
+  {
+   "slug": "notification-email-inbox",
+   "title": "Notification Email Inbox",
+   "url": "https://penciltale.in/illustrations/notification-email-inbox/"
+  },
+  {
+   "slug": "notification-mute-settings",
+   "title": "Notification Mute Settings",
+   "url": "https://penciltale.in/illustrations/notification-mute-settings/"
+  },
+  {
+   "slug": "notification-push-phone",
+   "title": "Notification Push Phone",
+   "url": "https://penciltale.in/illustrations/notification-push-phone/"
+  },
+  {
+   "slug": "notification-reminder-clock",
+   "title": "Notification Reminder Clock",
+   "url": "https://penciltale.in/illustrations/notification-reminder-clock/"
+  },
+  {
+   "slug": "notification-toast-popup",
+   "title": "Notification Toast Popup",
+   "url": "https://penciltale.in/illustrations/notification-toast-popup/"
+  },
+  {
+   "slug": "notifications-alerts",
+   "title": "Notifications Alerts",
+   "url": "https://penciltale.in/illustrations/notifications-alerts/"
+  },
+  {
+   "slug": "offer-bundle-deal",
+   "title": "Offer Bundle Deal",
+   "url": "https://penciltale.in/illustrations/offer-bundle-deal/"
+  },
+  {
+   "slug": "offer-cashback-reward",
+   "title": "Offer Cashback Reward",
+   "url": "https://penciltale.in/illustrations/offer-cashback-reward/"
+  },
+  {
+   "slug": "offer-discount-coupon",
+   "title": "Offer Discount Coupon",
+   "url": "https://penciltale.in/illustrations/offer-discount-coupon/"
+  },
+  {
+   "slug": "offer-limited-time-deal",
+   "title": "Offer Limited Time Deal",
+   "url": "https://penciltale.in/illustrations/offer-limited-time-deal/"
+  },
+  {
+   "slug": "offer-sale-banner",
+   "title": "Offer Sale Banner",
+   "url": "https://penciltale.in/illustrations/offer-sale-banner/"
+  },
+  {
+   "slug": "offer-student-discount",
+   "title": "Offer Student Discount",
+   "url": "https://penciltale.in/illustrations/offer-student-discount/"
+  },
+  {
+   "slug": "onboarding-add-payment-method",
+   "title": "Onboarding Add Payment Method",
+   "url": "https://penciltale.in/illustrations/onboarding-add-payment-method/"
+  },
+  {
+   "slug": "onboarding-choose-language",
+   "title": "Onboarding Choose Language",
+   "url": "https://penciltale.in/illustrations/onboarding-choose-language/"
+  },
+  {
+   "slug": "onboarding-choose-your-plan-3",
+   "title": "Onboarding Choose Your Plan 3",
+   "url": "https://penciltale.in/illustrations/onboarding-choose-your-plan-3/"
+  },
+  {
+   "slug": "onboarding-connect-your-tools",
+   "title": "Onboarding Connect Your Tools",
+   "url": "https://penciltale.in/illustrations/onboarding-connect-your-tools/"
+  },
+  {
+   "slug": "onboarding-enable-notifications",
+   "title": "Onboarding Enable Notifications",
+   "url": "https://penciltale.in/illustrations/onboarding-enable-notifications/"
+  },
+  {
+   "slug": "onboarding-getting-started-checklist",
+   "title": "Onboarding Getting Started Checklist",
+   "url": "https://penciltale.in/illustrations/onboarding-getting-started-checklist/"
+  },
+  {
+   "slug": "onboarding-import-your-data",
+   "title": "Onboarding Import Your Data",
+   "url": "https://penciltale.in/illustrations/onboarding-import-your-data/"
+  },
+  {
+   "slug": "onboarding-invite-by-link",
+   "title": "Onboarding Invite By Link",
+   "url": "https://penciltale.in/illustrations/onboarding-invite-by-link/"
+  },
+  {
+   "slug": "onboarding-personalize-dashboard",
+   "title": "Onboarding Personalize Dashboard",
+   "url": "https://penciltale.in/illustrations/onboarding-personalize-dashboard/"
+  },
+  {
+   "slug": "onboarding-preferences-panel",
+   "title": "Onboarding Preferences Panel",
+   "url": "https://penciltale.in/illustrations/onboarding-preferences-panel/"
+  },
+  {
+   "slug": "onboarding-profile-v3",
+   "title": "Onboarding Profile V3",
+   "url": "https://penciltale.in/illustrations/onboarding-profile-v3/"
+  },
+  {
+   "slug": "onboarding-set-working-hours",
+   "title": "Onboarding Set Working Hours",
+   "url": "https://penciltale.in/illustrations/onboarding-set-working-hours/"
+  },
+  {
+   "slug": "onboarding-set-your-goals",
+   "title": "Onboarding Set Your Goals",
+   "url": "https://penciltale.in/illustrations/onboarding-set-your-goals/"
+  },
+  {
+   "slug": "onboarding-start-from-template",
+   "title": "Onboarding Start From Template",
+   "url": "https://penciltale.in/illustrations/onboarding-start-from-template/"
+  },
+  {
+   "slug": "onboarding-team-invite",
+   "title": "Onboarding Team Invite",
+   "url": "https://penciltale.in/illustrations/onboarding-team-invite/"
+  },
+  {
+   "slug": "onboarding-tutorial-maren-batch3",
+   "title": "Onboarding Tutorial Maren Batch3",
+   "url": "https://penciltale.in/illustrations/onboarding-tutorial-maren-batch3/"
+  },
+  {
+   "slug": "onboarding-tutorial-staircase",
+   "title": "Onboarding Tutorial Staircase",
+   "url": "https://penciltale.in/illustrations/onboarding-tutorial-staircase/"
+  },
+  {
+   "slug": "onboarding-upload-profile-photo",
+   "title": "Onboarding Upload Profile Photo",
+   "url": "https://penciltale.in/illustrations/onboarding-upload-profile-photo/"
+  },
+  {
+   "slug": "onboarding-verify-phone-number",
+   "title": "Onboarding Verify Phone Number",
+   "url": "https://penciltale.in/illustrations/onboarding-verify-phone-number/"
+  },
+  {
+   "slug": "onboarding-welcome",
+   "title": "Onboarding Welcome",
+   "url": "https://penciltale.in/illustrations/onboarding-welcome/"
+  },
+  {
+   "slug": "onboarding-workspace-setup",
+   "title": "Onboarding Workspace Setup",
+   "url": "https://penciltale.in/illustrations/onboarding-workspace-setup/"
+  },
+  {
+   "slug": "online-course-laptop",
+   "title": "Online Course Laptop",
+   "url": "https://penciltale.in/illustrations/online-course-laptop/"
+  },
+  {
+   "slug": "passkey-login",
+   "title": "Passkey Login",
+   "url": "https://penciltale.in/illustrations/passkey-login/"
+  },
+  {
+   "slug": "payment-card-checkout",
+   "title": "Payment Card Checkout",
+   "url": "https://penciltale.in/illustrations/payment-card-checkout/"
+  },
+  {
+   "slug": "payment-failed",
+   "title": "Payment Failed",
+   "url": "https://penciltale.in/illustrations/payment-failed/"
+  },
+  {
+   "slug": "payment-invoice-paid",
+   "title": "Payment Invoice Paid",
+   "url": "https://penciltale.in/illustrations/payment-invoice-paid/"
+  },
+  {
+   "slug": "payment-mobile-wallet",
+   "title": "Payment Mobile Wallet",
+   "url": "https://penciltale.in/illustrations/payment-mobile-wallet/"
+  },
+  {
+   "slug": "payment-secure-transaction",
+   "title": "Payment Secure Transaction",
+   "url": "https://penciltale.in/illustrations/payment-secure-transaction/"
+  },
+  {
+   "slug": "payment-success",
+   "title": "Payment Success",
+   "url": "https://penciltale.in/illustrations/payment-success/"
+  },
+  {
+   "slug": "pets-adoption-meet-and-greet",
+   "title": "Pets Adoption Meet And Greet",
+   "url": "https://penciltale.in/illustrations/pets-adoption-meet-and-greet/"
+  },
+  {
+   "slug": "pets-aquarium-shop",
+   "title": "Pets Aquarium Shop",
+   "url": "https://penciltale.in/illustrations/pets-aquarium-shop/"
+  },
+  {
+   "slug": "pets-bird-care",
+   "title": "Pets Bird Care",
+   "url": "https://penciltale.in/illustrations/pets-bird-care/"
+  },
+  {
+   "slug": "pets-cat-care-at-home",
+   "title": "Pets Cat Care At Home",
+   "url": "https://penciltale.in/illustrations/pets-cat-care-at-home/"
+  },
+  {
+   "slug": "pets-dog-walking-app-route",
+   "title": "Pets Dog Walking App Route",
+   "url": "https://penciltale.in/illustrations/pets-dog-walking-app-route/"
+  },
+  {
+   "slug": "pets-exotic-pet-care",
+   "title": "Pets Exotic Pet Care",
+   "url": "https://penciltale.in/illustrations/pets-exotic-pet-care/"
+  },
+  {
+   "slug": "pets-farm-animals",
+   "title": "Pets Farm Animals",
+   "url": "https://penciltale.in/illustrations/pets-farm-animals/"
+  },
+  {
+   "slug": "pets-grooming-salon-bath",
+   "title": "Pets Grooming Salon Bath",
+   "url": "https://penciltale.in/illustrations/pets-grooming-salon-bath/"
+  },
+  {
+   "slug": "pets-horse-riding-booking",
+   "title": "Pets Horse Riding Booking",
+   "url": "https://penciltale.in/illustrations/pets-horse-riding-booking/"
+  },
+  {
+   "slug": "pets-lost-pet-found",
+   "title": "Pets Lost Pet Found",
+   "url": "https://penciltale.in/illustrations/pets-lost-pet-found/"
+  },
+  {
+   "slug": "pets-pet-community-app",
+   "title": "Pets Pet Community App",
+   "url": "https://penciltale.in/illustrations/pets-pet-community-app/"
+  },
+  {
+   "slug": "pets-pet-food-shop-shelf",
+   "title": "Pets Pet Food Shop Shelf",
+   "url": "https://penciltale.in/illustrations/pets-pet-food-shop-shelf/"
+  },
+  {
+   "slug": "pets-pet-hotel-boarding",
+   "title": "Pets Pet Hotel Boarding",
+   "url": "https://penciltale.in/illustrations/pets-pet-hotel-boarding/"
+  },
+  {
+   "slug": "pets-pet-insurance",
+   "title": "Pets Pet Insurance",
+   "url": "https://penciltale.in/illustrations/pets-pet-insurance/"
+  },
+  {
+   "slug": "pets-pet-pharmacy",
+   "title": "Pets Pet Pharmacy",
+   "url": "https://penciltale.in/illustrations/pets-pet-pharmacy/"
+  },
+  {
+   "slug": "pets-pet-training-class",
+   "title": "Pets Pet Training Class",
+   "url": "https://penciltale.in/illustrations/pets-pet-training-class/"
+  },
+  {
+   "slug": "pets-vet-appointment-checkup",
+   "title": "Pets Vet Appointment Checkup",
+   "url": "https://penciltale.in/illustrations/pets-vet-appointment-checkup/"
+  },
+  {
+   "slug": "pets-wildlife-charity",
+   "title": "Pets Wildlife Charity",
+   "url": "https://penciltale.in/illustrations/pets-wildlife-charity/"
+  },
+  {
+   "slug": "place-check-in-location",
+   "title": "Place Check In Location",
+   "url": "https://penciltale.in/illustrations/place-check-in-location/"
+  },
+  {
+   "slug": "place-favourite-places",
+   "title": "Place Favourite Places",
+   "url": "https://penciltale.in/illustrations/place-favourite-places/"
+  },
+  {
+   "slug": "place-nearby-restaurants",
+   "title": "Place Nearby Restaurants",
+   "url": "https://penciltale.in/illustrations/place-nearby-restaurants/"
+  },
+  {
+   "slug": "place-nearby-shops",
+   "title": "Place Nearby Shops",
+   "url": "https://penciltale.in/illustrations/place-nearby-shops/"
+  },
+  {
+   "slug": "place-opening-hours-location",
+   "title": "Place Opening Hours Location",
+   "url": "https://penciltale.in/illustrations/place-opening-hours-location/"
+  },
+  {
+   "slug": "place-share-live-location",
+   "title": "Place Share Live Location",
+   "url": "https://penciltale.in/illustrations/place-share-live-location/"
+  },
+  {
+   "slug": "pricing-basic-plan",
+   "title": "Pricing Basic Plan",
+   "url": "https://penciltale.in/illustrations/pricing-basic-plan/"
+  },
+  {
+   "slug": "pricing-enterprise-plan",
+   "title": "Pricing Enterprise Plan",
+   "url": "https://penciltale.in/illustrations/pricing-enterprise-plan/"
+  },
+  {
+   "slug": "pricing-free-trial",
+   "title": "Pricing Free Trial",
+   "url": "https://penciltale.in/illustrations/pricing-free-trial/"
+  },
+  {
+   "slug": "pricing-plan-comparison",
+   "title": "Pricing Plan Comparison",
+   "url": "https://penciltale.in/illustrations/pricing-plan-comparison/"
+  },
+  {
+   "slug": "pricing-premium-plan",
+   "title": "Pricing Premium Plan",
+   "url": "https://penciltale.in/illustrations/pricing-premium-plan/"
+  },
+  {
+   "slug": "pricing-toggle-monthly-yearly",
+   "title": "Pricing Toggle Monthly Yearly",
+   "url": "https://penciltale.in/illustrations/pricing-toggle-monthly-yearly/"
+  },
+  {
+   "slug": "qr-code-login",
+   "title": "Qr Code Login",
+   "url": "https://penciltale.in/illustrations/qr-code-login/"
+  },
+  {
+   "slug": "quiet-bell-empty-notifications",
+   "title": "Quiet Bell Empty Notifications",
+   "url": "https://penciltale.in/illustrations/quiet-bell-empty-notifications/"
+  },
+  {
+   "slug": "quiet-bubbles",
+   "title": "Quiet Bubbles",
+   "url": "https://penciltale.in/illustrations/quiet-bubbles/"
+  },
+  {
+   "slug": "quiet-inbox",
+   "title": "Quiet Inbox",
+   "url": "https://penciltale.in/illustrations/quiet-inbox/"
+  },
+  {
+   "slug": "quiet-stage",
+   "title": "Quiet Stage",
+   "url": "https://penciltale.in/illustrations/quiet-stage/"
+  },
+  {
+   "slug": "quiz-exam-pencil",
+   "title": "Quiz Exam Pencil",
+   "url": "https://penciltale.in/illustrations/quiz-exam-pencil/"
+  },
+  {
+   "slug": "rate-limit-too-many-requests",
+   "title": "Rate Limit Too Many Requests",
+   "url": "https://penciltale.in/illustrations/rate-limit-too-many-requests/"
+  },
+  {
+   "slug": "real-estate-listing",
+   "title": "Real Estate Listing",
+   "url": "https://penciltale.in/illustrations/real-estate-listing/"
+  },
+  {
+   "slug": "realestate-agent-keys",
+   "title": "Realestate Agent Keys",
+   "url": "https://penciltale.in/illustrations/realestate-agent-keys/"
+  },
+  {
+   "slug": "realestate-apartment-tour",
+   "title": "Realestate Apartment Tour",
+   "url": "https://penciltale.in/illustrations/realestate-apartment-tour/"
+  },
+  {
+   "slug": "realestate-construction-home",
+   "title": "Realestate Construction Home",
+   "url": "https://penciltale.in/illustrations/realestate-construction-home/"
+  },
+  {
+   "slug": "realestate-first-home",
+   "title": "Realestate First Home",
+   "url": "https://penciltale.in/illustrations/realestate-first-home/"
+  },
+  {
+   "slug": "realestate-floor-plan",
+   "title": "Realestate Floor Plan",
+   "url": "https://penciltale.in/illustrations/realestate-floor-plan/"
+  },
+  {
+   "slug": "realestate-home-inspection",
+   "title": "Realestate Home Inspection",
+   "url": "https://penciltale.in/illustrations/realestate-home-inspection/"
+  },
+  {
+   "slug": "realestate-home-valuation",
+   "title": "Realestate Home Valuation",
+   "url": "https://penciltale.in/illustrations/realestate-home-valuation/"
+  },
+  {
+   "slug": "realestate-house-search",
+   "title": "Realestate House Search",
+   "url": "https://penciltale.in/illustrations/realestate-house-search/"
+  },
+  {
+   "slug": "realestate-landlord-tenant",
+   "title": "Realestate Landlord Tenant",
+   "url": "https://penciltale.in/illustrations/realestate-landlord-tenant/"
+  },
+  {
+   "slug": "realestate-luxury-villa",
+   "title": "Realestate Luxury Villa",
+   "url": "https://penciltale.in/illustrations/realestate-luxury-villa/"
+  },
+  {
+   "slug": "realestate-map-pins",
+   "title": "Realestate Map Pins",
+   "url": "https://penciltale.in/illustrations/realestate-map-pins/"
+  },
+  {
+   "slug": "realestate-mortgage-calc",
+   "title": "Realestate Mortgage Calc",
+   "url": "https://penciltale.in/illustrations/realestate-mortgage-calc/"
+  },
+  {
+   "slug": "realestate-moving-boxes",
+   "title": "Realestate Moving Boxes",
+   "url": "https://penciltale.in/illustrations/realestate-moving-boxes/"
+  },
+  {
+   "slug": "realestate-neighborhood",
+   "title": "Realestate Neighborhood",
+   "url": "https://penciltale.in/illustrations/realestate-neighborhood/"
+  },
+  {
+   "slug": "realestate-open-house",
+   "title": "Realestate Open House",
+   "url": "https://penciltale.in/illustrations/realestate-open-house/"
+  },
+  {
+   "slug": "realestate-property-gallery",
+   "title": "Realestate Property Gallery",
+   "url": "https://penciltale.in/illustrations/realestate-property-gallery/"
+  },
+  {
+   "slug": "realestate-rent-contract",
+   "title": "Realestate Rent Contract",
+   "url": "https://penciltale.in/illustrations/realestate-rent-contract/"
+  },
+  {
+   "slug": "realestate-smart-home",
+   "title": "Realestate Smart Home",
+   "url": "https://penciltale.in/illustrations/realestate-smart-home/"
+  },
+  {
+   "slug": "reminder-calendar-bell",
+   "title": "Reminder Calendar Bell",
+   "url": "https://penciltale.in/illustrations/reminder-calendar-bell/"
+  },
+  {
+   "slug": "reminder-meeting-alert",
+   "title": "Reminder Meeting Alert",
+   "url": "https://penciltale.in/illustrations/reminder-meeting-alert/"
+  },
+  {
+   "slug": "reminder-task-due",
+   "title": "Reminder Task Due",
+   "url": "https://penciltale.in/illustrations/reminder-task-due/"
+  },
+  {
+   "slug": "remote-team-collaboration",
+   "title": "Remote Team Collaboration",
+   "url": "https://penciltale.in/illustrations/remote-team-collaboration/"
+  },
+  {
+   "slug": "remote-team-home-offices",
+   "title": "Remote Team Home Offices",
+   "url": "https://penciltale.in/illustrations/remote-team-home-offices/"
+  },
+  {
+   "slug": "remote-team-time-zones",
+   "title": "Remote Team Time Zones",
+   "url": "https://penciltale.in/illustrations/remote-team-time-zones/"
+  },
+  {
+   "slug": "remote-team-world-map",
+   "title": "Remote Team World Map",
+   "url": "https://penciltale.in/illustrations/remote-team-world-map/"
+  },
+  {
+   "slug": "remote-worker-coffee-laptop",
+   "title": "Remote Worker Coffee Laptop",
+   "url": "https://penciltale.in/illustrations/remote-worker-coffee-laptop/"
+  },
+  {
+   "slug": "reports-document-charts",
+   "title": "Reports Document Charts",
+   "url": "https://penciltale.in/illustrations/reports-document-charts/"
+  },
+  {
+   "slug": "reports-insight-bulb",
+   "title": "Reports Insight Bulb",
+   "url": "https://penciltale.in/illustrations/reports-insight-bulb/"
+  },
+  {
+   "slug": "reports-presentation",
+   "title": "Reports Presentation",
+   "url": "https://penciltale.in/illustrations/reports-presentation/"
+  },
+  {
+   "slug": "reports-weekly-review",
+   "title": "Reports Weekly Review",
+   "url": "https://penciltale.in/illustrations/reports-weekly-review/"
+  },
+  {
+   "slug": "review-client-success-story",
+   "title": "Review Client Success Story",
+   "url": "https://penciltale.in/illustrations/review-client-success-story/"
+  },
+  {
+   "slug": "review-community-trust-circle",
+   "title": "Review Community Trust Circle",
+   "url": "https://penciltale.in/illustrations/review-community-trust-circle/"
+  },
+  {
+   "slug": "review-customer-loyalty-heart",
+   "title": "Review Customer Loyalty Heart",
+   "url": "https://penciltale.in/illustrations/review-customer-loyalty-heart/"
+  },
+  {
+   "slug": "review-customer-quote-bubble",
+   "title": "Review Customer Quote Bubble",
+   "url": "https://penciltale.in/illustrations/review-customer-quote-bubble/"
+  },
+  {
+   "slug": "review-customer-satisfaction-survey",
+   "title": "Review Customer Satisfaction Survey",
+   "url": "https://penciltale.in/illustrations/review-customer-satisfaction-survey/"
+  },
+  {
+   "slug": "review-customer-testimonial-card",
+   "title": "Review Customer Testimonial Card",
+   "url": "https://penciltale.in/illustrations/review-customer-testimonial-card/"
+  },
+  {
+   "slug": "review-feedback-form-stars",
+   "title": "Review Feedback Form Stars",
+   "url": "https://penciltale.in/illustrations/review-feedback-form-stars/"
+  },
+  {
+   "slug": "review-five-star-rating",
+   "title": "Review Five Star Rating",
+   "url": "https://penciltale.in/illustrations/review-five-star-rating/"
+  },
+  {
+   "slug": "review-happy-customer-portrait",
+   "title": "Review Happy Customer Portrait",
+   "url": "https://penciltale.in/illustrations/review-happy-customer-portrait/"
+  },
+  {
+   "slug": "review-happy-shopper-bags",
+   "title": "Review Happy Shopper Bags",
+   "url": "https://penciltale.in/illustrations/review-happy-shopper-bags/"
+  },
+  {
+   "slug": "review-positive-feedback-team",
+   "title": "Review Positive Feedback Team",
+   "url": "https://penciltale.in/illustrations/review-positive-feedback-team/"
+  },
+  {
+   "slug": "review-rating-stars-phone",
+   "title": "Review Rating Stars Phone",
+   "url": "https://penciltale.in/illustrations/review-rating-stars-phone/"
+  },
+  {
+   "slug": "review-reputation-growth-chart",
+   "title": "Review Reputation Growth Chart",
+   "url": "https://penciltale.in/illustrations/review-reputation-growth-chart/"
+  },
+  {
+   "slug": "review-star-review-writing",
+   "title": "Review Star Review Writing",
+   "url": "https://penciltale.in/illustrations/review-star-review-writing/"
+  },
+  {
+   "slug": "review-thumbs-up-feedback",
+   "title": "Review Thumbs Up Feedback",
+   "url": "https://penciltale.in/illustrations/review-thumbs-up-feedback/"
+  },
+  {
+   "slug": "review-trust-badge-shield",
+   "title": "Review Trust Badge Shield",
+   "url": "https://penciltale.in/illustrations/review-trust-badge-shield/"
+  },
+  {
+   "slug": "review-verified-buyer-check",
+   "title": "Review Verified Buyer Check",
+   "url": "https://penciltale.in/illustrations/review-verified-buyer-check/"
+  },
+  {
+   "slug": "review-word-of-mouth",
+   "title": "Review Word Of Mouth",
+   "url": "https://penciltale.in/illustrations/review-word-of-mouth/"
+  },
+  {
+   "slug": "route-cycling-route",
+   "title": "Route Cycling Route",
+   "url": "https://penciltale.in/illustrations/route-cycling-route/"
+  },
+  {
+   "slug": "route-delivery-tracking",
+   "title": "Route Delivery Tracking",
+   "url": "https://penciltale.in/illustrations/route-delivery-tracking/"
+  },
+  {
+   "slug": "route-driving-directions",
+   "title": "Route Driving Directions",
+   "url": "https://penciltale.in/illustrations/route-driving-directions/"
+  },
+  {
+   "slug": "route-multi-stop-journey",
+   "title": "Route Multi Stop Journey",
+   "url": "https://penciltale.in/illustrations/route-multi-stop-journey/"
+  },
+  {
+   "slug": "route-public-transit",
+   "title": "Route Public Transit",
+   "url": "https://penciltale.in/illustrations/route-public-transit/"
+  },
+  {
+   "slug": "route-walking-path",
+   "title": "Route Walking Path",
+   "url": "https://penciltale.in/illustrations/route-walking-path/"
+  },
+  {
+   "slug": "saas-automation-workflow",
+   "title": "Saas Automation Workflow",
+   "url": "https://penciltale.in/illustrations/saas-automation-workflow/"
+  },
+  {
+   "slug": "saas-dashboard-control-board-v2",
+   "title": "Saas Dashboard Control Board V2",
+   "url": "https://penciltale.in/illustrations/saas-dashboard-control-board-v2/"
+  },
+  {
+   "slug": "saas-design-review-feedback",
+   "title": "Saas Design Review Feedback",
+   "url": "https://penciltale.in/illustrations/saas-design-review-feedback/"
+  },
+  {
+   "slug": "saas-email-marketing-campaign",
+   "title": "Saas Email Marketing Campaign",
+   "url": "https://penciltale.in/illustrations/saas-email-marketing-campaign/"
+  },
+  {
+   "slug": "saas-hero-automation-flow",
+   "title": "Saas Hero Automation Flow",
+   "url": "https://penciltale.in/illustrations/saas-hero-automation-flow/"
+  },
+  {
+   "slug": "saas-hero-cloud-workspace",
+   "title": "Saas Hero Cloud Workspace",
+   "url": "https://penciltale.in/illustrations/saas-hero-cloud-workspace/"
+  },
+  {
+   "slug": "saas-hero-dashboard-window",
+   "title": "Saas Hero Dashboard Window",
+   "url": "https://penciltale.in/illustrations/saas-hero-dashboard-window/"
+  },
+  {
+   "slug": "saas-hero-team-launchpad",
+   "title": "Saas Hero Team Launchpad",
+   "url": "https://penciltale.in/illustrations/saas-hero-team-launchpad/"
+  },
+  {
+   "slug": "saas-integrations-isolde",
+   "title": "Saas Integrations Isolde",
+   "url": "https://penciltale.in/illustrations/saas-integrations-isolde/"
+  },
+  {
+   "slug": "saas-invoice-billing",
+   "title": "Saas Invoice Billing",
+   "url": "https://penciltale.in/illustrations/saas-invoice-billing/"
+  },
+  {
+   "slug": "saas-job-recruitment-hiring",
+   "title": "Saas Job Recruitment Hiring",
+   "url": "https://penciltale.in/illustrations/saas-job-recruitment-hiring/"
+  },
+  {
+   "slug": "saas-live-co-editing",
+   "title": "Saas Live Co Editing",
+   "url": "https://penciltale.in/illustrations/saas-live-co-editing/"
+  },
+  {
+   "slug": "saas-online-learning-course",
+   "title": "Saas Online Learning Course",
+   "url": "https://penciltale.in/illustrations/saas-online-learning-course/"
+  },
+  {
+   "slug": "saas-podcast-streaming",
+   "title": "Saas Podcast Streaming",
+   "url": "https://penciltale.in/illustrations/saas-podcast-streaming/"
+  },
+  {
+   "slug": "saas-pricing-plans-v2",
+   "title": "Saas Pricing Plans V2",
+   "url": "https://penciltale.in/illustrations/saas-pricing-plans-v2/"
+  },
+  {
+   "slug": "saas-project-management-board",
+   "title": "Saas Project Management Board",
+   "url": "https://penciltale.in/illustrations/saas-project-management-board/"
+  },
+  {
+   "slug": "saas-reports-export",
+   "title": "Saas Reports Export",
+   "url": "https://penciltale.in/illustrations/saas-reports-export/"
+  },
+  {
+   "slug": "saas-time-tracking",
+   "title": "Saas Time Tracking",
+   "url": "https://penciltale.in/illustrations/saas-time-tracking/"
+  },
+  {
+   "slug": "salon-barber-grooming-chair",
+   "title": "Salon Barber Grooming Chair",
+   "url": "https://penciltale.in/illustrations/salon-barber-grooming-chair/"
+  },
+  {
+   "slug": "salon-bridal-makeup-preparation",
+   "title": "Salon Bridal Makeup Preparation",
+   "url": "https://penciltale.in/illustrations/salon-bridal-makeup-preparation/"
+  },
+  {
+   "slug": "salon-hair-color-transformation",
+   "title": "Salon Hair Color Transformation",
+   "url": "https://penciltale.in/illustrations/salon-hair-color-transformation/"
+  },
+  {
+   "slug": "salon-haircut-appointment",
+   "title": "Salon Haircut Appointment",
+   "url": "https://penciltale.in/illustrations/salon-haircut-appointment/"
+  },
+  {
+   "slug": "salon-mobile-beautician-home-visit",
+   "title": "Salon Mobile Beautician Home Visit",
+   "url": "https://penciltale.in/illustrations/salon-mobile-beautician-home-visit/"
+  },
+  {
+   "slug": "salon-spa-facial-treatment",
+   "title": "Salon Spa Facial Treatment",
+   "url": "https://penciltale.in/illustrations/salon-spa-facial-treatment/"
+  },
+  {
+   "slug": "same-day-delivery",
+   "title": "Same Day Delivery",
+   "url": "https://penciltale.in/illustrations/same-day-delivery/"
+  },
+  {
+   "slug": "science-lab-experiment",
+   "title": "Science Lab Experiment",
+   "url": "https://penciltale.in/illustrations/science-lab-experiment/"
+  },
+  {
+   "slug": "search-and-discovery",
+   "title": "Search And Discovery",
+   "url": "https://penciltale.in/illustrations/search-and-discovery/"
+  },
+  {
+   "slug": "security-antivirus-protection",
+   "title": "Security Antivirus Protection",
+   "url": "https://penciltale.in/illustrations/security-antivirus-protection/"
+  },
+  {
+   "slug": "security-audit",
+   "title": "Security Audit",
+   "url": "https://penciltale.in/illustrations/security-audit/"
+  },
+  {
+   "slug": "security-data-breach-alert",
+   "title": "Security Data Breach Alert",
+   "url": "https://penciltale.in/illustrations/security-data-breach-alert/"
+  },
+  {
+   "slug": "security-encryption-cipher-ode",
+   "title": "Security Encryption Cipher Ode",
+   "url": "https://penciltale.in/illustrations/security-encryption-cipher-ode/"
+  },
+  {
+   "slug": "security-firewall",
+   "title": "Security Firewall",
+   "url": "https://penciltale.in/illustrations/security-firewall/"
+  },
+  {
+   "slug": "security-firewall-2",
+   "title": "Security Firewall 2",
+   "url": "https://penciltale.in/illustrations/security-firewall-2/"
+  },
+  {
+   "slug": "security-identity-verification",
+   "title": "Security Identity Verification",
+   "url": "https://penciltale.in/illustrations/security-identity-verification/"
+  },
+  {
+   "slug": "security-locked-door",
+   "title": "Security Locked Door",
+   "url": "https://penciltale.in/illustrations/security-locked-door/"
+  },
+  {
+   "slug": "security-password-manager-vault",
+   "title": "Security Password Manager Vault",
+   "url": "https://penciltale.in/illustrations/security-password-manager-vault/"
+  },
+  {
+   "slug": "security-phishing-protection-o",
+   "title": "Security Phishing Protection O",
+   "url": "https://penciltale.in/illustrations/security-phishing-protection-o/"
+  },
+  {
+   "slug": "security-privacy-vault",
+   "title": "Security Privacy Vault",
+   "url": "https://penciltale.in/illustrations/security-privacy-vault/"
+  },
+  {
+   "slug": "security-safe-browsing-warning",
+   "title": "Security Safe Browsing Warning",
+   "url": "https://penciltale.in/illustrations/security-safe-browsing-warning/"
+  },
+  {
+   "slug": "security-secure-cloud-storage",
+   "title": "Security Secure Cloud Storage",
+   "url": "https://penciltale.in/illustrations/security-secure-cloud-storage/"
+  },
+  {
+   "slug": "security-secure-password",
+   "title": "Security Secure Password",
+   "url": "https://penciltale.in/illustrations/security-secure-password/"
+  },
+  {
+   "slug": "security-secure-payment-shield",
+   "title": "Security Secure Payment Shield",
+   "url": "https://penciltale.in/illustrations/security-secure-payment-shield/"
+  },
+  {
+   "slug": "security-secure-payment-vivien",
+   "title": "Security Secure Payment Vivien",
+   "url": "https://penciltale.in/illustrations/security-secure-payment-vivien/"
+  },
+  {
+   "slug": "security-spam-filter-protection",
+   "title": "Security Spam Filter Protection",
+   "url": "https://penciltale.in/illustrations/security-spam-filter-protection/"
+  },
+  {
+   "slug": "security-two-step-security-check",
+   "title": "Security Two Step Security Check",
+   "url": "https://penciltale.in/illustrations/security-two-step-security-check/"
+  },
+  {
+   "slug": "security-vpn-privacy-connection",
+   "title": "Security Vpn Privacy Connection",
+   "url": "https://penciltale.in/illustrations/security-vpn-privacy-connection/"
+  },
+  {
+   "slug": "seo-backlink-network",
+   "title": "Seo Backlink Network",
+   "url": "https://penciltale.in/illustrations/seo-backlink-network/"
+  },
+  {
+   "slug": "seo-keyword-research",
+   "title": "Seo Keyword Research",
+   "url": "https://penciltale.in/illustrations/seo-keyword-research/"
+  },
+  {
+   "slug": "seo-search-ranking-climb",
+   "title": "Seo Search Ranking Climb",
+   "url": "https://penciltale.in/illustrations/seo-search-ranking-climb/"
+  },
+  {
+   "slug": "seo-website-audit-checklist",
+   "title": "Seo Website Audit Checklist",
+   "url": "https://penciltale.in/illustrations/seo-website-audit-checklist/"
+  },
+  {
+   "slug": "set-your-first-goal",
+   "title": "Set Your First Goal",
+   "url": "https://penciltale.in/illustrations/set-your-first-goal/"
+  },
+  {
+   "slug": "sign-up-create-account",
+   "title": "Sign Up Create Account",
+   "url": "https://penciltale.in/illustrations/sign-up-create-account/"
+  },
+  {
+   "slug": "sign-up-odette",
+   "title": "Sign Up Odette",
+   "url": "https://penciltale.in/illustrations/sign-up-odette/"
+  },
+  {
+   "slug": "silent-shelf",
+   "title": "Silent Shelf",
+   "url": "https://penciltale.in/illustrations/silent-shelf/"
+  },
+  {
+   "slug": "social-comments-engagement",
+   "title": "Social Comments Engagement",
+   "url": "https://penciltale.in/illustrations/social-comments-engagement/"
+  },
+  {
+   "slug": "social-community-engagement",
+   "title": "Social Community Engagement",
+   "url": "https://penciltale.in/illustrations/social-community-engagement/"
+  },
+  {
+   "slug": "social-community-group-chat",
+   "title": "Social Community Group Chat",
+   "url": "https://penciltale.in/illustrations/social-community-group-chat/"
+  },
+  {
+   "slug": "social-content-calendar-planning",
+   "title": "Social Content Calendar Planning",
+   "url": "https://penciltale.in/illustrations/social-content-calendar-planning/"
+  },
+  {
+   "slug": "social-creator-studio-desk",
+   "title": "Social Creator Studio Desk",
+   "url": "https://penciltale.in/illustrations/social-creator-studio-desk/"
+  },
+  {
+   "slug": "social-digital-wellbeing-break",
+   "title": "Social Digital Wellbeing Break",
+   "url": "https://penciltale.in/illustrations/social-digital-wellbeing-break/"
+  },
+  {
+   "slug": "social-editorial-calendar-planner",
+   "title": "Social Editorial Calendar Planner",
+   "url": "https://penciltale.in/illustrations/social-editorial-calendar-planner/"
+  },
+  {
+   "slug": "social-event-meetup-community",
+   "title": "Social Event Meetup Community",
+   "url": "https://penciltale.in/illustrations/social-event-meetup-community/"
+  },
+  {
+   "slug": "social-followers-growth-chart",
+   "title": "Social Followers Growth Chart",
+   "url": "https://penciltale.in/illustrations/social-followers-growth-chart/"
+  },
+  {
+   "slug": "social-influencer-brand-collab",
+   "title": "Social Influencer Brand Collab",
+   "url": "https://penciltale.in/illustrations/social-influencer-brand-collab/"
+  },
+  {
+   "slug": "social-influencer-collaboration",
+   "title": "Social Influencer Collaboration",
+   "url": "https://penciltale.in/illustrations/social-influencer-collaboration/"
+  },
+  {
+   "slug": "social-live-stream-audience",
+   "title": "Social Live Stream Audience",
+   "url": "https://penciltale.in/illustrations/social-live-stream-audience/"
+  },
+  {
+   "slug": "social-media-scheduling",
+   "title": "Social Media Scheduling",
+   "url": "https://penciltale.in/illustrations/social-media-scheduling/"
+  },
+  {
+   "slug": "social-messaging-friends-phone",
+   "title": "Social Messaging Friends Phone",
+   "url": "https://penciltale.in/illustrations/social-messaging-friends-phone/"
+  },
+  {
+   "slug": "social-newsletter-subscribers",
+   "title": "Social Newsletter Subscribers",
+   "url": "https://penciltale.in/illustrations/social-newsletter-subscribers/"
+  },
+  {
+   "slug": "social-online-forum-discussion",
+   "title": "Social Online Forum Discussion",
+   "url": "https://penciltale.in/illustrations/social-online-forum-discussion/"
+  },
+  {
+   "slug": "social-photo-sharing-gallery",
+   "title": "Social Photo Sharing Gallery",
+   "url": "https://penciltale.in/illustrations/social-photo-sharing-gallery/"
+  },
+  {
+   "slug": "social-podcast-microphone-host",
+   "title": "Social Podcast Microphone Host",
+   "url": "https://penciltale.in/illustrations/social-podcast-microphone-host/"
+  },
+  {
+   "slug": "social-profile-creator-phone",
+   "title": "Social Profile Creator Phone",
+   "url": "https://penciltale.in/illustrations/social-profile-creator-phone/"
+  },
+  {
+   "slug": "social-review-rating-stars",
+   "title": "Social Review Rating Stars",
+   "url": "https://penciltale.in/illustrations/social-review-rating-stars/"
+  },
+  {
+   "slug": "social-video-recording-tripod",
+   "title": "Social Video Recording Tripod",
+   "url": "https://penciltale.in/illustrations/social-video-recording-tripod/"
+  },
+  {
+   "slug": "social-viral-share-network",
+   "title": "Social Viral Share Network",
+   "url": "https://penciltale.in/illustrations/social-viral-share-network/"
+  },
+  {
+   "slug": "social-webinar-presentation",
+   "title": "Social Webinar Presentation",
+   "url": "https://penciltale.in/illustrations/social-webinar-presentation/"
+  },
+  {
+   "slug": "sports-basketball-hoop",
+   "title": "Sports Basketball Hoop",
+   "url": "https://penciltale.in/illustrations/sports-basketball-hoop/"
+  },
+  {
+   "slug": "sports-cycling-race",
+   "title": "Sports Cycling Race",
+   "url": "https://penciltale.in/illustrations/sports-cycling-race/"
+  },
+  {
+   "slug": "sports-football-kick",
+   "title": "Sports Football Kick",
+   "url": "https://penciltale.in/illustrations/sports-football-kick/"
+  },
+  {
+   "slug": "sports-tennis-serve",
+   "title": "Sports Tennis Serve",
+   "url": "https://penciltale.in/illustrations/sports-tennis-serve/"
+  },
+  {
+   "slug": "student-study-desk",
+   "title": "Student Study Desk",
+   "url": "https://penciltale.in/illustrations/student-study-desk/"
+  },
+  {
+   "slug": "success-anniversary-celebration",
+   "title": "Success Anniversary Celebration",
+   "url": "https://penciltale.in/illustrations/success-anniversary-celebration/"
+  },
+  {
+   "slug": "success-certificate-earned",
+   "title": "Success Certificate Earned",
+   "url": "https://penciltale.in/illustrations/success-certificate-earned/"
+  },
+  {
+   "slug": "success-course-completed-2",
+   "title": "Success Course Completed 2",
+   "url": "https://penciltale.in/illustrations/success-course-completed-2/"
+  },
+  {
+   "slug": "success-feedback-submitted",
+   "title": "Success Feedback Submitted",
+   "url": "https://penciltale.in/illustrations/success-feedback-submitted/"
+  },
+  {
+   "slug": "success-goal-achieved",
+   "title": "Success Goal Achieved",
+   "url": "https://penciltale.in/illustrations/success-goal-achieved/"
+  },
+  {
+   "slug": "success-order-confirmed",
+   "title": "Success Order Confirmed",
+   "url": "https://penciltale.in/illustrations/success-order-confirmed/"
+  },
+  {
+   "slug": "success-order-delivered",
+   "title": "Success Order Delivered",
+   "url": "https://penciltale.in/illustrations/success-order-delivered/"
+  },
+  {
+   "slug": "success-payment-refunded",
+   "title": "Success Payment Refunded",
+   "url": "https://penciltale.in/illustrations/success-payment-refunded/"
+  },
+  {
+   "slug": "success-payment-success",
+   "title": "Success Payment Success",
+   "url": "https://penciltale.in/illustrations/success-payment-success/"
+  },
+  {
+   "slug": "success-profile-completed",
+   "title": "Success Profile Completed",
+   "url": "https://penciltale.in/illustrations/success-profile-completed/"
+  },
+  {
+   "slug": "success-referral-reward",
+   "title": "Success Referral Reward",
+   "url": "https://penciltale.in/illustrations/success-referral-reward/"
+  },
+  {
+   "slug": "success-reviews-ratings",
+   "title": "Success Reviews Ratings",
+   "url": "https://penciltale.in/illustrations/success-reviews-ratings/"
+  },
+  {
+   "slug": "success-rosette",
+   "title": "Success Rosette",
+   "url": "https://penciltale.in/illustrations/success-rosette/"
+  },
+  {
+   "slug": "success-streak-maintained",
+   "title": "Success Streak Maintained",
+   "url": "https://penciltale.in/illustrations/success-streak-maintained/"
+  },
+  {
+   "slug": "success-subscription-upgraded",
+   "title": "Success Subscription Upgraded",
+   "url": "https://penciltale.in/illustrations/success-subscription-upgraded/"
+  },
+  {
+   "slug": "success-task-complete",
+   "title": "Success Task Complete",
+   "url": "https://penciltale.in/illustrations/success-task-complete/"
+  },
+  {
+   "slug": "success-welcome-back",
+   "title": "Success Welcome Back",
+   "url": "https://penciltale.in/illustrations/success-welcome-back/"
+  },
+  {
+   "slug": "support-account-recovery",
+   "title": "Support Account Recovery",
+   "url": "https://penciltale.in/illustrations/support-account-recovery/"
+  },
+  {
+   "slug": "support-bug-report",
+   "title": "Support Bug Report",
+   "url": "https://penciltale.in/illustrations/support-bug-report/"
+  },
+  {
+   "slug": "support-community-forum",
+   "title": "Support Community Forum",
+   "url": "https://penciltale.in/illustrations/support-community-forum/"
+  },
+  {
+   "slug": "support-complaint-resolution",
+   "title": "Support Complaint Resolution",
+   "url": "https://penciltale.in/illustrations/support-complaint-resolution/"
+  },
+  {
+   "slug": "support-customer-smile-call",
+   "title": "Support Customer Smile Call",
+   "url": "https://penciltale.in/illustrations/support-customer-smile-call/"
+  },
+  {
+   "slug": "support-faq-accordion",
+   "title": "Support Faq Accordion",
+   "url": "https://penciltale.in/illustrations/support-faq-accordion/"
+  },
+  {
+   "slug": "support-feedback-stars",
+   "title": "Support Feedback Stars",
+   "url": "https://penciltale.in/illustrations/support-feedback-stars/"
+  },
+  {
+   "slug": "support-guide-document",
+   "title": "Support Guide Document",
+   "url": "https://penciltale.in/illustrations/support-guide-document/"
+  },
+  {
+   "slug": "support-headset-agent",
+   "title": "Support Headset Agent",
+   "url": "https://penciltale.in/illustrations/support-headset-agent/"
+  },
+  {
+   "slug": "support-help-center-search",
+   "title": "Support Help Center Search",
+   "url": "https://penciltale.in/illustrations/support-help-center-search/"
+  },
+  {
+   "slug": "support-knowledge-base-books",
+   "title": "Support Knowledge Base Books",
+   "url": "https://penciltale.in/illustrations/support-knowledge-base-books/"
+  },
+  {
+   "slug": "support-live-chat-window",
+   "title": "Support Live Chat Window",
+   "url": "https://penciltale.in/illustrations/support-live-chat-window/"
+  },
+  {
+   "slug": "support-onboarding-help",
+   "title": "Support Onboarding Help",
+   "url": "https://penciltale.in/illustrations/support-onboarding-help/"
+  },
+  {
+   "slug": "support-password-reset-help",
+   "title": "Support Password Reset Help",
+   "url": "https://penciltale.in/illustrations/support-password-reset-help/"
+  },
+  {
+   "slug": "support-status-uptime",
+   "title": "Support Status Uptime",
+   "url": "https://penciltale.in/illustrations/support-status-uptime/"
+  },
+  {
+   "slug": "support-ticket-queue",
+   "title": "Support Ticket Queue",
+   "url": "https://penciltale.in/illustrations/support-ticket-queue/"
+  },
+  {
+   "slug": "support-user-training-webinar",
+   "title": "Support User Training Webinar",
+   "url": "https://penciltale.in/illustrations/support-user-training-webinar/"
+  },
+  {
+   "slug": "support-video-tutorial",
+   "title": "Support Video Tutorial",
+   "url": "https://penciltale.in/illustrations/support-video-tutorial/"
+  },
+  {
+   "slug": "survey-feedback-forms",
+   "title": "Survey Feedback Forms",
+   "url": "https://penciltale.in/illustrations/survey-feedback-forms/"
+  },
+  {
+   "slug": "task-complete",
+   "title": "Task Complete",
+   "url": "https://penciltale.in/illustrations/task-complete/"
+  },
+  {
+   "slug": "tasks-checklist-team",
+   "title": "Tasks Checklist Team",
+   "url": "https://penciltale.in/illustrations/tasks-checklist-team/"
+  },
+  {
+   "slug": "tasks-deadline-calendar",
+   "title": "Tasks Deadline Calendar",
+   "url": "https://penciltale.in/illustrations/tasks-deadline-calendar/"
+  },
+  {
+   "slug": "tasks-kanban-board",
+   "title": "Tasks Kanban Board",
+   "url": "https://penciltale.in/illustrations/tasks-kanban-board/"
+  },
+  {
+   "slug": "tasks-timeline-roadmap",
+   "title": "Tasks Timeline Roadmap",
+   "url": "https://penciltale.in/illustrations/tasks-timeline-roadmap/"
+  },
+  {
+   "slug": "teacher-whiteboard-online",
+   "title": "Teacher Whiteboard Online",
+   "url": "https://penciltale.in/illustrations/teacher-whiteboard-online/"
+  },
+  {
+   "slug": "team-async-messages",
+   "title": "Team Async Messages",
+   "url": "https://penciltale.in/illustrations/team-async-messages/"
+  },
+  {
+   "slug": "team-chat-bubbles",
+   "title": "Team Chat Bubbles",
+   "url": "https://penciltale.in/illustrations/team-chat-bubbles/"
+  },
+  {
+   "slug": "team-coach-training",
+   "title": "Team Coach Training",
+   "url": "https://penciltale.in/illustrations/team-coach-training/"
+  },
+  {
+   "slug": "team-marathon-finish",
+   "title": "Team Marathon Finish",
+   "url": "https://penciltale.in/illustrations/team-marathon-finish/"
+  },
+  {
+   "slug": "team-shared-document",
+   "title": "Team Shared Document",
+   "url": "https://penciltale.in/illustrations/team-shared-document/"
+  },
+  {
+   "slug": "team-sports-trophy",
+   "title": "Team Sports Trophy",
+   "url": "https://penciltale.in/illustrations/team-sports-trophy/"
+  },
+  {
+   "slug": "thank-you-message",
+   "title": "Thank You Message",
+   "url": "https://penciltale.in/illustrations/thank-you-message/"
+  },
+  {
+   "slug": "too-many-attempts-locked",
+   "title": "Too Many Attempts Locked",
+   "url": "https://penciltale.in/illustrations/too-many-attempts-locked/"
+  },
+  {
+   "slug": "travel-airport-checkin",
+   "title": "Travel Airport Checkin",
+   "url": "https://penciltale.in/illustrations/travel-airport-checkin/"
+  },
+  {
+   "slug": "travel-beach-vacation",
+   "title": "Travel Beach Vacation",
+   "url": "https://penciltale.in/illustrations/travel-beach-vacation/"
+  },
+  {
+   "slug": "travel-booking",
+   "title": "Travel Booking",
+   "url": "https://penciltale.in/illustrations/travel-booking/"
+  },
+  {
+   "slug": "travel-booking-app-phone",
+   "title": "Travel Booking App Phone",
+   "url": "https://penciltale.in/illustrations/travel-booking-app-phone/"
+  },
+  {
+   "slug": "travel-camping-nature",
+   "title": "Travel Camping Nature",
+   "url": "https://penciltale.in/illustrations/travel-camping-nature/"
+  },
+  {
+   "slug": "travel-city-tour",
+   "title": "Travel City Tour",
+   "url": "https://penciltale.in/illustrations/travel-city-tour/"
+  },
+  {
+   "slug": "travel-flight-booking",
+   "title": "Travel Flight Booking",
+   "url": "https://penciltale.in/illustrations/travel-flight-booking/"
+  },
+  {
+   "slug": "travel-food-tour",
+   "title": "Travel Food Tour",
+   "url": "https://penciltale.in/illustrations/travel-food-tour/"
+  },
+  {
+   "slug": "travel-hotel-stay",
+   "title": "Travel Hotel Stay",
+   "url": "https://penciltale.in/illustrations/travel-hotel-stay/"
+  },
+  {
+   "slug": "travel-island-boat",
+   "title": "Travel Island Boat",
+   "url": "https://penciltale.in/illustrations/travel-island-boat/"
+  },
+  {
+   "slug": "travel-luggage-packing",
+   "title": "Travel Luggage Packing",
+   "url": "https://penciltale.in/illustrations/travel-luggage-packing/"
+  },
+  {
+   "slug": "travel-mountain-hike",
+   "title": "Travel Mountain Hike",
+   "url": "https://penciltale.in/illustrations/travel-mountain-hike/"
+  },
+  {
+   "slug": "travel-passport-visa",
+   "title": "Travel Passport Visa",
+   "url": "https://penciltale.in/illustrations/travel-passport-visa/"
+  },
+  {
+   "slug": "travel-road-trip-car",
+   "title": "Travel Road Trip Car",
+   "url": "https://penciltale.in/illustrations/travel-road-trip-car/"
+  },
+  {
+   "slug": "travel-tour-guide",
+   "title": "Travel Tour Guide",
+   "url": "https://penciltale.in/illustrations/travel-tour-guide/"
+  },
+  {
+   "slug": "travel-train-journey",
+   "title": "Travel Train Journey",
+   "url": "https://penciltale.in/illustrations/travel-train-journey/"
+  },
+  {
+   "slug": "travel-travel-photography",
+   "title": "Travel Travel Photography",
+   "url": "https://penciltale.in/illustrations/travel-travel-photography/"
+  },
+  {
+   "slug": "travel-trip-planning-map",
+   "title": "Travel Trip Planning Map",
+   "url": "https://penciltale.in/illustrations/travel-trip-planning-map/"
+  },
+  {
+   "slug": "travel-winter-ski-trip",
+   "title": "Travel Winter Ski Trip",
+   "url": "https://penciltale.in/illustrations/travel-winter-ski-trip/"
+  },
+  {
+   "slug": "two-factor-verification",
+   "title": "Two Factor Verification",
+   "url": "https://penciltale.in/illustrations/two-factor-verification/"
+  },
+  {
+   "slug": "unmarked-shelf",
+   "title": "Unmarked Shelf",
+   "url": "https://penciltale.in/illustrations/unmarked-shelf/"
+  },
+  {
+   "slug": "unpinned-map",
+   "title": "Unpinned Map",
+   "url": "https://penciltale.in/illustrations/unpinned-map/"
+  },
+  {
+   "slug": "untouched-ribbon",
+   "title": "Untouched Ribbon",
+   "url": "https://penciltale.in/illustrations/untouched-ribbon/"
+  },
+  {
+   "slug": "upload-failed",
+   "title": "Upload Failed",
+   "url": "https://penciltale.in/illustrations/upload-failed/"
+  },
+  {
+   "slug": "v-ecommerce-size-guide",
+   "title": "V Ecommerce Size Guide",
+   "url": "https://penciltale.in/illustrations/v-ecommerce-size-guide/"
+  },
+  {
+   "slug": "v-security-vpn-private-tunnel",
+   "title": "V Security Vpn Private Tunnel",
+   "url": "https://penciltale.in/illustrations/v-security-vpn-private-tunnel/"
+  },
+  {
+   "slug": "video-meeting",
+   "title": "Video Meeting",
+   "url": "https://penciltale.in/illustrations/video-meeting/"
+  },
+  {
+   "slug": "virtual-classroom-grid",
+   "title": "Virtual Classroom Grid",
+   "url": "https://penciltale.in/illustrations/virtual-classroom-grid/"
+  },
+  {
+   "slug": "waiting-chairs",
+   "title": "Waiting Chairs",
+   "url": "https://penciltale.in/illustrations/waiting-chairs/"
+  },
+  {
+   "slug": "waiting-tray",
+   "title": "Waiting Tray",
+   "url": "https://penciltale.in/illustrations/waiting-tray/"
+  },
+  {
+   "slug": "waitlist-mailbox-flag",
+   "title": "Waitlist Mailbox Flag",
+   "url": "https://penciltale.in/illustrations/waitlist-mailbox-flag/"
+  },
+  {
+   "slug": "waitlist-queue-door",
+   "title": "Waitlist Queue Door",
+   "url": "https://penciltale.in/illustrations/waitlist-queue-door/"
+  },
+  {
+   "slug": "weather-forecast-app",
+   "title": "Weather Forecast App",
+   "url": "https://penciltale.in/illustrations/weather-forecast-app/"
+  },
+  {
+   "slug": "wellness-meditation-breath",
+   "title": "Wellness Meditation Breath",
+   "url": "https://penciltale.in/illustrations/wellness-meditation-breath/"
+  },
+  {
+   "slug": "wellness-sleep-routine",
+   "title": "Wellness Sleep Routine",
+   "url": "https://penciltale.in/illustrations/wellness-sleep-routine/"
+  },
+  {
+   "slug": "wellness-stretching-morning",
+   "title": "Wellness Stretching Morning",
+   "url": "https://penciltale.in/illustrations/wellness-stretching-morning/"
+  },
+  {
+   "slug": "wellness-water-hydration",
+   "title": "Wellness Water Hydration",
+   "url": "https://penciltale.in/illustrations/wellness-water-hydration/"
+  },
+  {
+   "slug": "workflow-approval",
+   "title": "Workflow Approval",
+   "url": "https://penciltale.in/illustrations/workflow-approval/"
+  }
+ ],
+ "categories": [
+  {
+   "name": "Empty States",
+   "url": "https://penciltale.in/category/empty-states/",
+   "illustrations": 22
+  },
+  {
+   "name": "Onboarding",
+   "url": "https://penciltale.in/category/onboarding/",
+   "illustrations": 22
+  },
+  {
+   "name": "404 & Errors",
+   "url": "https://penciltale.in/category/404-and-errors/",
+   "illustrations": 23
+  },
+  {
+   "name": "Login and Account",
+   "url": "https://penciltale.in/category/login-and-account/",
+   "illustrations": 23
+  },
+  {
+   "name": "Success and Feedback",
+   "url": "https://penciltale.in/category/success-and-feedback/",
+   "illustrations": 25
+  },
+  {
+   "name": "SaaS and Product",
+   "url": "https://penciltale.in/category/saas-and-product/",
+   "illustrations": 38
+  },
+  {
+   "name": "E-commerce",
+   "url": "https://penciltale.in/category/e-commerce/",
+   "illustrations": 22
+  },
+  {
+   "name": "Security",
+   "url": "https://penciltale.in/category/security/",
+   "illustrations": 20
+  },
+  {
+   "name": "AI and Chat",
+   "url": "https://penciltale.in/category/ai-and-chat/",
+   "illustrations": 18
+  },
+  {
+   "name": "Hero & Landing Pages",
+   "url": "https://penciltale.in/category/hero-and-landing-pages/",
+   "illustrations": 18
+  },
+  {
+   "name": "Teamwork & Remote Work",
+   "url": "https://penciltale.in/category/teamwork-and-remote-work/",
+   "illustrations": 18
+  },
+  {
+   "name": "Dashboard & Analytics",
+   "url": "https://penciltale.in/category/dashboard-and-analytics/",
+   "illustrations": 18
+  },
+  {
+   "name": "Marketing & Growth",
+   "url": "https://penciltale.in/category/marketing-and-growth/",
+   "illustrations": 18
+  },
+  {
+   "name": "Finance & Payments",
+   "url": "https://penciltale.in/category/finance-and-payments/",
+   "illustrations": 18
+  },
+  {
+   "name": "Support & Help",
+   "url": "https://penciltale.in/category/support-and-help/",
+   "illustrations": 18
+  },
+  {
+   "name": "Education & E-Learning",
+   "url": "https://penciltale.in/category/education-and-e-learning/",
+   "illustrations": 18
+  },
+  {
+   "name": "Health & Wellness",
+   "url": "https://penciltale.in/category/health-and-wellness/",
+   "illustrations": 18
+  },
+  {
+   "name": "Travel & Tourism",
+   "url": "https://penciltale.in/category/travel-and-tourism/",
+   "illustrations": 18
+  },
+  {
+   "name": "Real Estate & Property",
+   "url": "https://penciltale.in/category/real-estate-and-property/",
+   "illustrations": 18
+  },
+  {
+   "name": "Food & Restaurant",
+   "url": "https://penciltale.in/category/food-and-restaurant/",
+   "illustrations": 18
+  },
+  {
+   "name": "Legal & Documents",
+   "url": "https://penciltale.in/category/legal-documents/",
+   "illustrations": 18
+  },
+  {
+   "name": "Environment & Sustainability",
+   "url": "https://penciltale.in/category/environment-sustainability/",
+   "illustrations": 18
+  },
+  {
+   "name": "Jobs & Careers",
+   "url": "https://penciltale.in/category/jobs-careers/",
+   "illustrations": 18
+  },
+  {
+   "name": "Sports & Fitness",
+   "url": "https://penciltale.in/category/sports-fitness/",
+   "illustrations": 18
+  },
+  {
+   "name": "Music & Entertainment",
+   "url": "https://penciltale.in/category/music-entertainment/",
+   "illustrations": 18
+  },
+  {
+   "name": "Pets & Animals",
+   "url": "https://penciltale.in/category/pets-animals/",
+   "illustrations": 18
+  },
+  {
+   "name": "Blog, Content & Newsletter",
+   "url": "https://penciltale.in/category/blog-content-newsletter/",
+   "illustrations": 18
+  },
+  {
+   "name": "Developer Tools & Coding",
+   "url": "https://penciltale.in/category/developer-tools-coding/",
+   "illustrations": 18
+  },
+  {
+   "name": "Events & Booking",
+   "url": "https://penciltale.in/category/events-and-booking/",
+   "illustrations": 18
+  },
+  {
+   "name": "Design & Creative",
+   "url": "https://penciltale.in/category/design-and-creative/",
+   "illustrations": 18
+  },
+  {
+   "name": "Social Media & Community",
+   "url": "https://penciltale.in/category/social-media-and-community/",
+   "illustrations": 18
+  },
+  {
+   "name": "Customer Reviews & Social Proof",
+   "url": "https://penciltale.in/category/customer-reviews-and-social-proof/",
+   "illustrations": 18
+  },
+  {
+   "name": "Pricing & Subscription Plans",
+   "url": "https://penciltale.in/category/pricing-and-subscription-plans/",
+   "illustrations": 18
+  },
+  {
+   "name": "Notifications & Alerts",
+   "url": "https://penciltale.in/category/notifications-and-alerts/",
+   "illustrations": 18
+  },
+  {
+   "name": "File Management & Uploads",
+   "url": "https://penciltale.in/category/file-management-and-uploads/",
+   "illustrations": 18
+  },
+  {
+   "name": "Maps & Location",
+   "url": "https://penciltale.in/category/maps-and-location/",
+   "illustrations": 18
+  },
+  {
+   "name": "Calendar & Scheduling",
+   "url": "https://penciltale.in/category/calendar-and-scheduling/",
+   "illustrations": 18
+  },
+  {
+   "name": "Home & Interior",
+   "url": "https://penciltale.in/category/home-and-interior/",
+   "illustrations": 18
+  },
+  {
+   "name": "Fashion & Beauty",
+   "url": "https://penciltale.in/category/fashion-and-beauty/",
+   "illustrations": 18
+  }
+ ]
+}
